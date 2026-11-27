@@ -1,0 +1,2451 @@
+Command: C:\Espressif\tools\python\v6.1-beta1\venv\Scripts\python.exe C:\esp\v6.1-beta1\esp-idf\tools/idf_monitor.py -p COM7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace D:\DUT\Year5\HeThongNhung\ambilight\build\ambilight.elf D:\DUT\Year5\HeThongNhung\ambilight\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1-beta1\venv\Scripts\python.exe' 'C:\esp\v6.1-beta1\esp-idf\tools\idf.py'
+ESP-ROM:esp32c3-api1-20210207
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x155c
+load:0x403cbf10,len:0xd10
+load:0x403ce710,len:0x2fcc
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v6.1-beta1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Nov 27 2026 10:09:55[0m
+[0;32mI (30) boot: chip revision: v0.4[0m
+[0;32mI (31) boot: efuse block revision: v1.3[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3c060020 size=151b4h ( 86452) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=000251dc vaddr=3fc92a00 size=02778h ( 10104) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=0002795c vaddr=40380000 size=086bch ( 34492) load[0m
+[0;32mI (114) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=5cbdch (379868) map[0m
+[0;32mI (176) esp_image: segment 4: paddr=0008cc04 vaddr=403886bc size=0a2c0h ( 41664) load[0m
+[0;32mI (184) esp_image: segment 5: paddr=00096ecc vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (190) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (191) boot: Disabling RNG early entropy source...[0m
+[0;32mI (202) cpu_start: Unicore app[0m
+[0;32mI (210) cpu_start: GPIO 20 and 21 are used as console UART I/O pins[0m
+[0;32mI (210) cpu_start: Pro cpu start user code[0m
+[0;32mI (210) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (212) app_init: Application information:[0m
+[0;32mI (216) app_init: Project name:     ambilight[0m
+[0;32mI (220) app_init: App version:      1[0m
+[0;32mI (224) app_init: Compile time:     Nov 27 2026 10:09:43[0m
+[0;32mI (229) app_init: ELF file SHA256:  aadbe5240...[0m
+[0;32mI (233) app_init: ESP-IDF:          v6.1-beta1[0m
+[0;32mI (237) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (241) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (245) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (249) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (255) heap_init: At 3FC99CD0 len 00026330 (152 KiB): RAM[0m
+[0;32mI (260) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (266) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (272) heap_init: At 50000024 len 00001FC4 (7 KiB): RTCRAM[0m
+[0;32mI (278) spi_flash: detected chip: generic[0m
+[0;32mI (281) spi_flash: flash io: dio[0m
+[0;33mW (284) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (297) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (303) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (309) coexist: coex firmware version: 789e098[0m
+[0;32mI (314) coexist: coexist rom version 9387209[0m
+[0;32mI (318) main_task: Started on CPU0[0m
+[0;32mI (327) main_task: Calling app_main()[0m
+[0;32mI (359) button: Button task start: OK[0m
+[0;32mI (359) ble: Khoi dong NimBLE host...[0m
+[0;32mI (360) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (360) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (365) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (373) BLE_INIT: Bluetooth MAC: e8:06:90:66:1d:26[0m
+[0;32mI (378) phy_init: phy_version 1235,8bd8c6fc,Apr 13 2026,18:46:20[0m
+[0;32mI (416) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (417) ble: === BLE SAN SANG === dia chi E8:06:90:66:1D:26[0m
+[0;32mI (418) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (420) NimBLE: disc_mode=2[0m
+[0;32mI (423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (432) NimBLE: [0m
+
+[0;32mI (434) ble: Dang quang ba, ten "AmbiLED" - SAN SANG KET NOI[0m
+[0;32mI (439) main: Da tao xong cac task: audio, dsp, led, button, ble. Cho BLE san sang...[0m
+[0;32mI (447) main_task: Returned from app_main()[0m
+[0;32mI (863) audio: I2S dang thu mau: fs=16000 Hz, khoi 256 mau (16 ms), khung FFT 512 mau[0m
+[0;32mI (1522) beat: BEAT low=32498 thr=28308[0m
+[0;32mI (1714) beat: BEAT low=30887 thr=30446[0m
+[0;32mI (1890) beat: low=25751 mean=19583 thr=29329[0m
+[0;32mI (2146) beat: BEAT low=31223 thr=28583[0m
+[0;32mI (2546) beat: BEAT low=28714 thr=28296[0m
+[0;32mI (2722) beat: BEAT low=27726 thr=26377[0m
+[0;32mI (2914) beat: low=11664 mean=19575 thr=27008[0m
+[0;32mI (2937) dsp: FFT 22184 us, peak x1000=268, agc x1000=1744[0m
+[0;32mI (2994) beat: BEAT low=30771 thr=26988[0m
+[0;32mI (3938) beat: low=10995 mean=14090 thr=22915[0m
+[0;32mI (4450) beat: BEAT low=17346 thr=16343[0m
+[0;32mI (4690) beat: BEAT low=21905 thr=14529[0m
+[0;32mI (4834) beat: BEAT low=18514 thr=14505[0m
+[0;32mI (4962) beat: low=10778 mean=10200 thr=14941[0m
+[0;32mI (4985) dsp: FFT 22208 us, peak x1000=283, agc x1000=1265[0m
+[0;32mI (5058) beat: BEAT low=15394 thr=14731[0m
+[0;32mI (5382) ble: App DA KET NOI, conn=1[0m
+[0;32mI (5570) beat: BEAT low=15791 thr=15423[0m
+[0;32mI (5986) beat: low=7686 mean=10155 thr=14651[0m
+[0;32mI (6115) beat: BEAT low=14914 thr=14521[0m
+[0;32mI (6162) ble: Notify pho: BAT[0m
+[0;32mI (6171) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6171) NimBLE: att_handle=19[0m
+
+[0;32mI (6265) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6265) NimBLE: att_handle=19[0m
+
+[0;32mI (6290) beat: BEAT low=15735 thr=14642[0m
+[0;32mI (6308) ble: Notify cau hinh: BAT[0m
+[0;32mI (6331) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6331) NimBLE: att_handle=19[0m
+
+[0;32mI (6425) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6425) NimBLE: att_handle=19[0m
+
+[0;32mI (6521) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6521) NimBLE: att_handle=19[0m
+
+[0;32mI (6617) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6617) NimBLE: att_handle=19[0m
+
+[0;32mI (6713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6713) NimBLE: att_handle=19[0m
+
+[0;32mI (6809) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6809) NimBLE: att_handle=19[0m
+
+[0;32mI (6905) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (6905) NimBLE: att_handle=19[0m
+
+[0;32mI (7001) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7001) NimBLE: att_handle=19[0m
+
+[0;32mI (7010) beat: low=2987 mean=8122 thr=12902[0m
+[0;32mI (7033) dsp: FFT 22261 us, peak x1000=151, agc x1000=918[0m
+[0;32mI (7097) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7097) NimBLE: att_handle=19[0m
+
+[0;32mI (7193) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7193) NimBLE: att_handle=19[0m
+
+[0;32mI (7289) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7289) NimBLE: att_handle=19[0m
+
+[0;32mI (7385) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7385) NimBLE: att_handle=19[0m
+
+[0;32mI (7481) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7481) NimBLE: att_handle=19[0m
+
+[0;32mI (7577) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7577) NimBLE: att_handle=19[0m
+
+[0;32mI (7666) beat: BEAT low=11281 thr=9843[0m
+[0;32mI (7674) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7674) NimBLE: att_handle=19[0m
+
+[0;32mI (7769) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7769) NimBLE: att_handle=19[0m
+
+[0;32mI (7865) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7865) NimBLE: att_handle=19[0m
+
+[0;32mI (7961) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (7961) NimBLE: att_handle=19[0m
+
+[0;32mI (8034) beat: low=6114 mean=7477 thr=10523[0m
+[0;32mI (8058) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8058) NimBLE: att_handle=19[0m
+
+[0;32mI (8130) beat: BEAT low=10635 thr=10476[0m
+[0;32mI (8153) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8154) NimBLE: att_handle=19[0m
+
+[0;32mI (8249) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8249) NimBLE: att_handle=19[0m
+
+[0;32mI (8345) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8345) NimBLE: att_handle=19[0m
+
+[0;32mI (8441) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8441) NimBLE: att_handle=19[0m
+
+[0;32mI (8537) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8537) NimBLE: att_handle=19[0m
+
+[0;32mI (8633) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8633) NimBLE: att_handle=19[0m
+
+[0;32mI (8690) beat: BEAT low=10465 thr=10158[0m
+[0;32mI (8729) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8729) NimBLE: att_handle=19[0m
+
+[0;32mI (8825) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8825) NimBLE: att_handle=19[0m
+
+[0;32mI (8921) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (8921) NimBLE: att_handle=19[0m
+
+[0;32mI (9017) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9017) NimBLE: att_handle=19[0m
+
+[0;32mI (9058) beat: BEAT low=12479 thr=9817[0m
+[0;32mI (9059) beat: low=12479 mean=6551 thr=9817[0m
+[0;32mI (9081) dsp: FFT 22239 us, peak x1000=182, agc x1000=666[0m
+[0;32mI (9113) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9113) NimBLE: att_handle=19[0m
+
+[0;32mI (9209) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9209) NimBLE: att_handle=19[0m
+
+[0;32mI (9305) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9305) NimBLE: att_handle=19[0m
+
+[0;32mI (9401) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9401) NimBLE: att_handle=19[0m
+
+[0;32mI (9497) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9497) NimBLE: att_handle=19[0m
+
+[0;32mI (9593) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9593) NimBLE: att_handle=19[0m
+
+[0;32mI (9689) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9689) NimBLE: att_handle=19[0m
+
+[0;32mI (9785) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9785) NimBLE: att_handle=19[0m
+
+[0;32mI (9881) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9881) NimBLE: att_handle=19[0m
+
+[0;32mI (9922) beat: BEAT low=9884 thr=8898[0m
+[0;32mI (9977) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (9977) NimBLE: att_handle=19[0m
+
+[0;32mI (10073) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10073) NimBLE: att_handle=19[0m
+
+[0;32mI (10082) beat: low=3965 mean=6063 thr=9174[0m
+[0;32mI (10169) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10169) NimBLE: att_handle=19[0m
+
+[0;32mI (10265) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10265) NimBLE: att_handle=19[0m
+
+[0;32mI (10361) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10361) NimBLE: att_handle=19[0m
+
+[0;32mI (10457) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10457) NimBLE: att_handle=19[0m
+
+
+Task            Abs time   %CPU
+monitor        	18		<1%
+IDLE           	2198611		21%
+Audio_Sample   	1934122		18%
+BLE_Notify     	42248		<1%
+Tmr Svc        	9443		<1%
+nimble_host    	35002		<1%
+esp_timer      	41968		<1%
+DSP_FFT        	5716536		56%
+btController   	34553		<1%
+LED_Effect     	90857		<1%
+Button         	44		<1%
+
+[0;32mI (10522) main: FFT 22772 us (cua so 32000 us), heap free 179284[0m
+[0;32mI (10522) main: BLE: da ket noi[0m
+[0;32mI (10553) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10553) NimBLE: att_handle=19[0m
+
+[0;32mI (10649) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10649) NimBLE: att_handle=19[0m
+
+[0;32mI (10745) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10745) NimBLE: att_handle=19[0m
+
+[0;32mI (10841) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10841) NimBLE: att_handle=19[0m
+
+[0;32mI (10937) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (10937) NimBLE: att_handle=19[0m
+
+[0;32mI (11033) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11033) NimBLE: att_handle=19[0m
+
+[0;32mI (11106) beat: low=4587 mean=5013 thr=7012[0m
+[0;32mI (11129) dsp: FFT 22214 us, peak x1000=109, agc x1000=483[0m
+[0;32mI (11130) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11130) NimBLE: att_handle=19[0m
+
+[0;32mI (11225) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11225) NimBLE: att_handle=19[0m
+
+[0;32mI (11321) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11321) NimBLE: att_handle=19[0m
+
+[0;32mI (11417) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11417) NimBLE: att_handle=19[0m
+
+[0;32mI (11513) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11513) NimBLE: att_handle=19[0m
+
+[0;32mI (11538) beat: BEAT low=8592 thr=6614[0m
+[0;32mI (11609) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11609) NimBLE: att_handle=19[0m
+
+[0;32mI (11705) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11705) NimBLE: att_handle=19[0m
+
+[0;32mI (11801) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11801) NimBLE: att_handle=19[0m
+
+[0;32mI (11897) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11897) NimBLE: att_handle=19[0m
+
+[0;32mI (11922) beat: BEAT low=7306 thr=6541[0m
+[0;32mI (11993) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (11993) NimBLE: att_handle=19[0m
+
+[0;32mI (12089) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12089) NimBLE: att_handle=19[0m
+
+[0;32mI (12130) beat: low=4120 mean=4363 thr=6521[0m
+[0;32mI (12185) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12185) NimBLE: att_handle=19[0m
+
+[0;32mI (12255) ble: App ghi: power=0 mode=0 hue=160 sat=255 bright=160 sens=128[0m
+[0;32mI (12282) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12282) NimBLE: att_handle=19[0m
+
+[0;32mI (12377) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12377) NimBLE: att_handle=19[0m
+
+[0;32mI (12473) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12473) NimBLE: att_handle=19[0m
+
+[0;32mI (12546) beat: BEAT low=6348 thr=6310[0m
+[0;32mI (12570) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12570) NimBLE: att_handle=19[0m
+
+[0;32mI (12665) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12665) NimBLE: att_handle=19[0m
+
+[0;32mI (12690) beat: BEAT low=6502 thr=6279[0m
+[0;32mI (12761) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12761) NimBLE: att_handle=19[0m
+
+[0;32mI (12857) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12857) NimBLE: att_handle=19[0m
+
+[0;32mI (12914) beat: BEAT low=6598 thr=6304[0m
+[0;32mI (12953) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (12953) NimBLE: att_handle=19[0m
+
+[0;32mI (13049) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13049) NimBLE: att_handle=19[0m
+
+[0;32mI (13074) beat: BEAT low=6620 thr=6370[0m
+[0;32mI (13133) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=160 sens=128[0m
+[0;32mI (13146) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13146) NimBLE: att_handle=19[0m
+
+[0;32mI (13154) beat: low=2100 mean=4277 thr=6388[0m
+[0;32mI (13177) dsp: FFT 22276 us, peak x1000=58, agc x1000=350[0m
+[0;32mI (13234) beat: BEAT low=7912 thr=6376[0m
+[0;32mI (13242) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13242) NimBLE: att_handle=19[0m
+
+[0;32mI (13337) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13337) NimBLE: att_handle=19[0m
+
+[0;32mI (13433) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13433) NimBLE: att_handle=19[0m
+
+[0;32mI (13529) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13529) NimBLE: att_handle=19[0m
+
+[0;32mI (13625) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13625) NimBLE: att_handle=19[0m
+
+[0;32mI (13650) beat: BEAT low=6590 thr=6512[0m
+[0;32mI (13721) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13721) NimBLE: att_handle=19[0m
+
+[0;32mI (13817) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13817) NimBLE: att_handle=19[0m
+
+[0;32mI (13913) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (13913) NimBLE: att_handle=19[0m
+
+[0;32mI (14009) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14009) NimBLE: att_handle=19[0m
+
+[0;32mI (14105) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14105) NimBLE: att_handle=19[0m
+
+[0;32mI (14178) beat: BEAT low=7154 thr=6101[0m
+[0;32mI (14179) beat: low=7154 mean=4276 thr=6101[0m
+[0;32mI (14202) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14202) NimBLE: att_handle=19[0m
+
+[0;32mI (14297) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14297) NimBLE: att_handle=19[0m
+
+[0;32mI (14393) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14393) NimBLE: att_handle=19[0m
+
+[0;32mI (14418) beat: BEAT low=6979 thr=6038[0m
+[0;32mI (14489) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14489) NimBLE: att_handle=19[0m
+
+[0;32mI (14585) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14585) NimBLE: att_handle=19[0m
+
+[0;32mI (14681) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14681) NimBLE: att_handle=19[0m
+
+[0;32mI (14777) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14777) NimBLE: att_handle=19[0m
+
+[0;32mI (14873) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14873) NimBLE: att_handle=19[0m
+
+[0;32mI (14962) beat: BEAT low=6594 thr=6000[0m
+[0;32mI (14970) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (14970) NimBLE: att_handle=19[0m
+
+[0;32mI (15065) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15065) NimBLE: att_handle=19[0m
+
+[0;32mI (15083) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=145 sens=128[0m
+[0;32mI (15161) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15161) NimBLE: att_handle=19[0m
+
+[0;32mI (15180) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=114 sens=128[0m
+[0;32mI (15202) beat: low=3488 mean=3901 thr=6000[0m
+[0;32mI (15225) dsp: FFT 22293 us, peak x1000=63, agc x1000=254[0m
+[0;32mI (15229) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=98 sens=128[0m
+[0;32mI (15257) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15257) NimBLE: att_handle=19[0m
+
+[0;32mI (15282) beat: BEAT low=6014 thr=6000[0m
+[0;32mI (15327) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=87 sens=128[0m
+[0;32mI (15353) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15353) NimBLE: att_handle=19[0m
+
+[0;32mI (15375) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=79 sens=128[0m
+[0;32mI (15424) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=74 sens=128[0m
+[0;32mI (15450) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15450) NimBLE: att_handle=19[0m
+
+[0;32mI (15522) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=68 sens=128[0m
+[0;32mI (15546) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15546) NimBLE: att_handle=19[0m
+
+[0;32mI (15570) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=63 sens=128[0m
+[0;32mI (15619) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=58 sens=128[0m
+[0;32mI (15642) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15642) NimBLE: att_handle=19[0m
+
+[0;32mI (15668) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=53 sens=128[0m
+[0;32mI (15682) beat: BEAT low=6362 thr=6000[0m
+[0;32mI (15737) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15737) NimBLE: att_handle=19[0m
+
+[0;32mI (15765) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=48 sens=128[0m
+[0;32mI (15814) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=42 sens=128[0m
+[0;32mI (15834) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15834) NimBLE: att_handle=19[0m
+
+[0;32mI (15912) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=37 sens=128[0m
+[0;32mI (15912) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=31 sens=128[0m
+[0;32mI (15932) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (15932) NimBLE: att_handle=19[0m
+
+[0;32mI (16009) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=24 sens=128[0m
+[0;32mI (16026) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16026) NimBLE: att_handle=19[0m
+
+[0;32mI (16066) beat: BEAT low=6293 thr=6000[0m
+[0;32mI (16107) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=18 sens=128[0m
+[0;32mI (16122) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16122) NimBLE: att_handle=19[0m
+
+[0;32mI (16217) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16217) NimBLE: att_handle=19[0m
+
+[0;32mI (16226) beat: low=4158 mean=4131 thr=6000[0m
+[0;32mI (16313) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16313) NimBLE: att_handle=19[0m
+
+[0;32mI (16409) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16409) NimBLE: att_handle=19[0m
+
+[0;32mI (16505) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16505) NimBLE: att_handle=19[0m
+
+[0;32mI (16601) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16601) NimBLE: att_handle=19[0m
+
+[0;32mI (16697) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16697) NimBLE: att_handle=19[0m
+
+[0;32mI (16789) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=23 sens=128[0m
+[0;32mI (16794) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16794) NimBLE: att_handle=19[0m
+
+[0;32mI (16838) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=14 sens=128[0m
+[0;32mI (16887) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=10 sens=128[0m
+[0;32mI (16890) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16890) NimBLE: att_handle=19[0m
+
+[0;32mI (16985) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (16985) NimBLE: att_handle=19[0m
+
+[0;32mI (17074) beat: BEAT low=6266 thr=6000[0m
+[0;32mI (17082) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17082) NimBLE: att_handle=19[0m
+
+[0;32mI (17177) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17177) NimBLE: att_handle=19[0m
+
+[0;32mI (17250) beat: low=3311 mean=3662 thr=6000[0m
+[0;32mI (17273) dsp: FFT 22211 us, peak x1000=90, agc x1000=359[0m
+[0;32mI (17274) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17274) NimBLE: att_handle=19[0m
+
+[0;32mI (17369) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17369) NimBLE: att_handle=19[0m
+
+[0;32mI (17465) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17465) NimBLE: att_handle=19[0m
+
+[0;32mI (17561) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17561) NimBLE: att_handle=19[0m
+
+[0;32mI (17657) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17657) NimBLE: att_handle=19[0m
+
+[0;32mI (17753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17753) NimBLE: att_handle=19[0m
+
+[0;32mI (17813) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=27 sens=128[0m
+[0;32mI (17849) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17849) NimBLE: att_handle=19[0m
+
+[0;32mI (17862) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=58 sens=128[0m
+[0;32mI (17945) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17945) NimBLE: att_handle=19[0m
+
+[0;32mI (18008) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=87 sens=128[0m
+[0;32mI (18009) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=129 sens=128[0m
+[0;32mI (18010) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=154 sens=128[0m
+[0;33mW (18020) audio: overrun: DSP chua xong buffer 0[0m
+[0;32mI (18045) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18045) NimBLE: att_handle=19[0m
+
+[0;32mI (18106) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=174 sens=128[0m
+[0;32mI (18137) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18137) NimBLE: att_handle=19[0m
+
+[0;32mI (18154) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=188 sens=128[0m
+[0;32mI (18203) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=205 sens=128[0m
+[0;32mI (18233) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18233) NimBLE: att_handle=19[0m
+
+[0;32mI (18252) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=219 sens=128[0m
+[0;32mI (18274) beat: low=3317 mean=3433 thr=6000[0m
+[0;32mI (18301) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=235 sens=128[0m
+[0;32mI (18329) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18329) NimBLE: att_handle=19[0m
+
+[0;32mI (18349) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=251 sens=128[0m
+[0;32mI (18425) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18425) NimBLE: att_handle=19[0m
+
+[0;32mI (18448) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=255 sens=128[0m
+[0;32mI (18521) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18521) NimBLE: att_handle=19[0m
+
+[0;32mI (18617) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18617) NimBLE: att_handle=19[0m
+
+[0;32mI (18713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18713) NimBLE: att_handle=19[0m
+
+[0;32mI (18809) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18809) NimBLE: att_handle=19[0m
+
+[0;32mI (18905) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18905) NimBLE: att_handle=19[0m
+
+[0;32mI (19001) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19001) NimBLE: att_handle=19[0m
+
+[0;32mI (19097) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19097) NimBLE: att_handle=19[0m
+
+[0;32mI (19193) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19193) NimBLE: att_handle=19[0m
+
+[0;32mI (19227) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=240 sens=128[0m
+[0;32mI (19275) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=221 sens=128[0m
+[0;32mI (19290) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19290) NimBLE: att_handle=19[0m
+
+[0;32mI (19298) beat: low=2196 mean=3218 thr=6000[0m
+[0;32mI (19321) dsp: FFT 22275 us, peak x1000=59, agc x1000=260[0m
+[0;32mI (19324) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=202 sens=128[0m
+[0;32mI (19373) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=190 sens=128[0m
+[0;32mI (19386) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19386) NimBLE: att_handle=19[0m
+
+[0;32mI (19470) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=174 sens=128[0m
+[0;32mI (19482) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19482) NimBLE: att_handle=19[0m
+
+[0;32mI (19519) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=157 sens=128[0m
+[0;32mI (19568) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=146 sens=128[0m
+[0;32mI (19578) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19578) NimBLE: att_handle=19[0m
+
+[0;32mI (19617) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=134 sens=128[0m
+[0;32mI (19665) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=127 sens=128[0m
+[0;32mI (19674) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19674) NimBLE: att_handle=19[0m
+
+[0;32mI (19714) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=124 sens=128[0m
+[0;32mI (19763) ble: App ghi: power=1 mode=0 hue=160 sat=255 bright=123 sens=128[0m
+[0;32mI (19770) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19770) NimBLE: att_handle=19[0m
+
+[0;32mI (19865) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19865) NimBLE: att_handle=19[0m
+
+[0;32mI (19961) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19961) NimBLE: att_handle=19[0m
+
+[0;32mI (20057) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20057) NimBLE: att_handle=19[0m
+
+[0;32mI (20153) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20153) NimBLE: att_handle=19[0m
+
+[0;32mI (20249) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20249) NimBLE: att_handle=19[0m
+
+[0;32mI (20299) ble: App ghi: power=1 mode=0 hue=160 sat=247 bright=123 sens=128[0m
+[0;32mI (20322) beat: low=3284 mean=3019 thr=6000[0m
+[0;32mI (20346) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20346) NimBLE: att_handle=19[0m
+
+[0;32mI (20348) ble: App ghi: power=1 mode=0 hue=160 sat=224 bright=123 sens=128[0m
+[0;32mI (20397) ble: App ghi: power=1 mode=0 hue=160 sat=197 bright=123 sens=128[0m
+[0;32mI (20441) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20441) NimBLE: att_handle=19[0m
+
+[0;32mI (20445) ble: App ghi: power=1 mode=0 hue=160 sat=184 bright=123 sens=128[0m
+[0;32mI (20494) ble: App ghi: power=1 mode=0 hue=160 sat=171 bright=123 sens=128[0m
+[0;32mI (20537) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20537) NimBLE: att_handle=19[0m
+
+
+Task            Abs time   %CPU
+monitor        	12446		<1%
+IDLE           	3886621		19%
+Audio_Sample   	3990975		19%
+BLE_Notify     	131607		<1%
+Tmr Svc        	22991		<1%
+nimble_host    	86947		<1%
+DSP_FFT        	11722074		57%
+btController   	85947		<1%
+LED_Effect     	199874		<1%
+Button         	44		<1%
+esp_timer      	43585		<1%
+
+[0;32mI (20543) ble: App ghi: power=1 mode=0 hue=160 sat=160 bright=123 sens=128[0m
+[0;32mI (20604) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20605) NimBLE: att_handle=19[0m
+
+[0;32mI (20605) main: FFT 22382 us (cua so 32000 us), heap free 179252[0m
+[0;32mI (20607) main: BLE: da ket noi[0m
+[0;32mI (20641) ble: App ghi: power=1 mode=0 hue=160 sat=149 bright=123 sens=128[0m
+[0;32mI (20697) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20697) NimBLE: att_handle=19[0m
+
+[0;32mI (20738) ble: App ghi: power=1 mode=0 hue=160 sat=139 bright=123 sens=128[0m
+[0;32mI (20787) ble: App ghi: power=1 mode=0 hue=160 sat=127 bright=123 sens=128[0m
+[0;32mI (20794) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20794) NimBLE: att_handle=19[0m
+
+[0;32mI (20835) ble: App ghi: power=1 mode=0 hue=160 sat=117 bright=123 sens=128[0m
+[0;32mI (20889) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20889) NimBLE: att_handle=19[0m
+
+[0;32mI (20933) ble: App ghi: power=1 mode=0 hue=160 sat=108 bright=123 sens=128[0m
+[0;32mI (20982) ble: App ghi: power=1 mode=0 hue=160 sat=102 bright=123 sens=128[0m
+[0;32mI (20986) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20986) NimBLE: att_handle=19[0m
+
+[0;32mI (21030) ble: App ghi: power=1 mode=0 hue=160 sat=96 bright=123 sens=128[0m
+[0;32mI (21081) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21081) NimBLE: att_handle=19[0m
+
+[0;32mI (21177) ble: App ghi: power=1 mode=0 hue=160 sat=92 bright=123 sens=128[0m
+[0;32mI (21178) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21178) NimBLE: att_handle=19[0m
+
+[0;32mI (21225) ble: App ghi: power=1 mode=0 hue=160 sat=87 bright=123 sens=128[0m
+[0;32mI (21273) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21273) NimBLE: att_handle=19[0m
+
+[0;32mI (21274) ble: App ghi: power=1 mode=0 hue=160 sat=82 bright=123 sens=128[0m
+[0;32mI (21323) ble: App ghi: power=1 mode=0 hue=160 sat=79 bright=123 sens=128[0m
+[0;32mI (21346) beat: low=4710 mean=3198 thr=6000[0m
+[0;32mI (21370) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21370) NimBLE: att_handle=19[0m
+
+[0;32mI (21372) ble: App ghi: power=1 mode=0 hue=160 sat=75 bright=123 sens=128[0m
+[0;32mI (21401) dsp: FFT 22209 us, peak x1000=92, agc x1000=189[0m
+[0;32mI (21465) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21465) NimBLE: att_handle=19[0m
+
+[0;32mI (21469) ble: App ghi: power=1 mode=0 hue=160 sat=73 bright=123 sens=128[0m
+[0;32mI (21518) ble: App ghi: power=1 mode=0 hue=160 sat=71 bright=123 sens=128[0m
+[0;32mI (21561) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21561) NimBLE: att_handle=19[0m
+
+[0;32mI (21567) ble: App ghi: power=1 mode=0 hue=160 sat=69 bright=123 sens=128[0m
+[0;32mI (21657) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21657) NimBLE: att_handle=19[0m
+
+[0;32mI (21664) ble: App ghi: power=1 mode=0 hue=160 sat=67 bright=123 sens=128[0m
+[0;32mI (21713) ble: App ghi: power=1 mode=0 hue=160 sat=66 bright=123 sens=128[0m
+[0;32mI (21753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21753) NimBLE: att_handle=19[0m
+
+[0;32mI (21762) ble: App ghi: power=1 mode=0 hue=160 sat=64 bright=123 sens=128[0m
+[0;32mI (21849) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21849) NimBLE: att_handle=19[0m
+
+[0;32mI (21859) ble: App ghi: power=1 mode=0 hue=160 sat=62 bright=123 sens=128[0m
+[0;32mI (21860) ble: App ghi: power=1 mode=0 hue=160 sat=59 bright=123 sens=128[0m
+[0;32mI (21861) ble: App ghi: power=1 mode=0 hue=160 sat=57 bright=123 sens=128[0m
+[0;32mI (21868) ble: App ghi: power=1 mode=0 hue=160 sat=54 bright=123 sens=128[0m
+[0;33mW (21890) audio: overrun: DSP chua xong buffer 1[0m
+[0;32mI (21908) ble: App ghi: power=1 mode=0 hue=160 sat=51 bright=123 sens=128[0m
+[0;33mW (21922) audio: overrun: DSP chua xong buffer 0[0m
+[0;32mI (21949) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21949) NimBLE: att_handle=19[0m
+
+[0;32mI (21957) ble: App ghi: power=1 mode=0 hue=160 sat=48 bright=123 sens=128[0m
+[0;32mI (22041) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22041) NimBLE: att_handle=19[0m
+
+[0;32mI (22054) ble: App ghi: power=1 mode=0 hue=160 sat=45 bright=123 sens=128[0m
+[0;32mI (22103) ble: App ghi: power=1 mode=0 hue=160 sat=41 bright=123 sens=128[0m
+[0;32mI (22137) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22137) NimBLE: att_handle=19[0m
+
+[0;32mI (22152) ble: App ghi: power=1 mode=0 hue=160 sat=38 bright=123 sens=128[0m
+[0;32mI (22152) ble: App ghi: power=1 mode=0 hue=160 sat=35 bright=123 sens=128[0m
+[0;32mI (22200) ble: App ghi: power=1 mode=0 hue=160 sat=33 bright=123 sens=128[0m
+[0;32mI (22233) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22233) NimBLE: att_handle=19[0m
+
+[0;32mI (22249) ble: App ghi: power=1 mode=0 hue=160 sat=31 bright=123 sens=128[0m
+[0;32mI (22329) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22329) NimBLE: att_handle=19[0m
+
+[0;32mI (22347) ble: App ghi: power=1 mode=0 hue=160 sat=28 bright=123 sens=128[0m
+[0;32mI (22347) ble: App ghi: power=1 mode=0 hue=160 sat=25 bright=123 sens=128[0m
+[0;32mI (22370) beat: low=2278 mean=3238 thr=6000[0m
+[0;32mI (22425) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22425) NimBLE: att_handle=19[0m
+
+[0;32mI (22445) ble: App ghi: power=1 mode=0 hue=160 sat=22 bright=123 sens=128[0m
+[0;32mI (22446) ble: App ghi: power=1 mode=0 hue=160 sat=18 bright=123 sens=128[0m
+[0;32mI (22493) ble: App ghi: power=1 mode=0 hue=160 sat=12 bright=123 sens=128[0m
+[0;32mI (22493) ble: App ghi: power=1 mode=0 hue=160 sat=12 bright=123 sens=128[0m
+[0;32mI (22495) ble: App ghi: power=1 mode=0 hue=160 sat=9 bright=123 sens=128[0m
+[0;33mW (22530) audio: overrun: DSP chua xong buffer 1[0m
+[0;32mI (22542) ble: App ghi: power=1 mode=0 hue=160 sat=8 bright=123 sens=128[0m
+[0;32mI (22554) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22554) NimBLE: att_handle=19[0m
+
+[0;32mI (22591) ble: App ghi: power=1 mode=0 hue=160 sat=7 bright=123 sens=128[0m
+[0;32mI (22649) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22649) NimBLE: att_handle=19[0m
+
+[0;32mI (22745) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22745) NimBLE: att_handle=19[0m
+
+[0;32mI (22785) ble: App ghi: power=1 mode=0 hue=160 sat=7 bright=123 sens=128[0m
+[0;32mI (22834) ble: App ghi: power=1 mode=0 hue=160 sat=8 bright=123 sens=128[0m
+[0;32mI (22842) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22842) NimBLE: att_handle=19[0m
+
+[0;32mI (22883) ble: App ghi: power=1 mode=0 hue=160 sat=9 bright=123 sens=128[0m
+[0;32mI (22932) ble: App ghi: power=1 mode=0 hue=160 sat=10 bright=123 sens=128[0m
+[0;32mI (22938) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22938) NimBLE: att_handle=19[0m
+
+[0;32mI (22981) ble: App ghi: power=1 mode=0 hue=160 sat=10 bright=123 sens=128[0m
+[0;32mI (23029) ble: App ghi: power=1 mode=0 hue=160 sat=11 bright=123 sens=128[0m
+[0;32mI (23034) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23034) NimBLE: att_handle=19[0m
+
+[0;32mI (23078) ble: App ghi: power=1 mode=0 hue=160 sat=11 bright=123 sens=128[0m
+[0;32mI (23129) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23129) NimBLE: att_handle=19[0m
+
+[0;32mI (23224) ble: App ghi: power=1 mode=0 hue=160 sat=11 bright=123 sens=128[0m
+[0;32mI (23226) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23226) NimBLE: att_handle=19[0m
+
+[0;32mI (23273) ble: App ghi: power=1 mode=0 hue=160 sat=9 bright=123 sens=128[0m
+[0;32mI (23321) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23321) NimBLE: att_handle=19[0m
+
+[0;32mI (23322) ble: App ghi: power=1 mode=0 hue=160 sat=6 bright=123 sens=128[0m
+[0;32mI (23371) ble: App ghi: power=1 mode=0 hue=160 sat=3 bright=123 sens=128[0m
+[0;32mI (23394) beat: low=2962 mean=3193 thr=6000[0m
+[0;32mI (23418) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23418) NimBLE: att_handle=19[0m
+
+[0;32mI (23419) ble: App ghi: power=1 mode=0 hue=160 sat=0 bright=123 sens=128[0m
+[0;32mI (23449) dsp: FFT 22250 us, peak x1000=66, agc x1000=137[0m
+[0;32mI (23513) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23513) NimBLE: att_handle=19[0m
+
+[0;32mI (23609) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23609) NimBLE: att_handle=19[0m
+
+[0;32mI (23705) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23705) NimBLE: att_handle=19[0m
+
+[0;32mI (23746) beat: BEAT low=6996 thr=6000[0m
+[0;32mI (23801) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23801) NimBLE: att_handle=19[0m
+
+[0;32mI (23897) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23897) NimBLE: att_handle=19[0m
+
+[0;32mI (23956) ble: App ghi: power=1 mode=0 hue=160 sat=22 bright=123 sens=128[0m
+[0;32mI (23993) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23993) NimBLE: att_handle=19[0m
+
+[0;32mI (24004) ble: App ghi: power=1 mode=0 hue=160 sat=38 bright=123 sens=128[0m
+[0;32mI (24053) ble: App ghi: power=1 mode=0 hue=160 sat=54 bright=123 sens=128[0m
+[0;32mI (24089) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24089) NimBLE: att_handle=19[0m
+
+[0;32mI (24102) ble: App ghi: power=1 mode=0 hue=160 sat=70 bright=123 sens=128[0m
+[0;32mI (24151) ble: App ghi: power=1 mode=0 hue=160 sat=86 bright=123 sens=128[0m
+[0;32mI (24185) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24185) NimBLE: att_handle=19[0m
+
+[0;32mI (24199) ble: App ghi: power=1 mode=0 hue=160 sat=102 bright=123 sens=128[0m
+[0;32mI (24248) ble: App ghi: power=1 mode=0 hue=160 sat=116 bright=123 sens=128[0m
+[0;32mI (24281) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24281) NimBLE: att_handle=19[0m
+
+[0;32mI (24297) ble: App ghi: power=1 mode=0 hue=160 sat=129 bright=123 sens=128[0m
+[0;32mI (24346) ble: App ghi: power=1 mode=0 hue=160 sat=140 bright=123 sens=128[0m
+[0;32mI (24377) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24377) NimBLE: att_handle=19[0m
+
+[0;32mI (24394) ble: App ghi: power=1 mode=0 hue=160 sat=149 bright=123 sens=128[0m
+[0;32mI (24418) beat: low=3224 mean=3562 thr=6000[0m
+[0;32mI (24473) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24473) NimBLE: att_handle=19[0m
+
+[0;32mI (24493) ble: App ghi: power=1 mode=0 hue=160 sat=158 bright=123 sens=128[0m
+[0;32mI (24493) ble: App ghi: power=1 mode=0 hue=160 sat=167 bright=123 sens=128[0m
+[0;32mI (24541) ble: App ghi: power=1 mode=0 hue=160 sat=175 bright=123 sens=128[0m
+[0;32mI (24569) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24569) NimBLE: att_handle=19[0m
+
+[0;32mI (24589) ble: App ghi: power=1 mode=0 hue=160 sat=181 bright=123 sens=128[0m
+[0;32mI (24638) ble: App ghi: power=1 mode=0 hue=160 sat=184 bright=123 sens=128[0m
+[0;32mI (24665) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24665) NimBLE: att_handle=19[0m
+
+[0;32mI (24687) ble: App ghi: power=1 mode=0 hue=160 sat=186 bright=123 sens=128[0m
+[0;32mI (24736) ble: App ghi: power=1 mode=0 hue=160 sat=189 bright=123 sens=128[0m
+[0;32mI (24762) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24762) NimBLE: att_handle=19[0m
+
+[0;32mI (24784) ble: App ghi: power=1 mode=0 hue=160 sat=192 bright=123 sens=128[0m
+[0;32mI (24833) ble: App ghi: power=1 mode=0 hue=160 sat=197 bright=123 sens=128[0m
+[0;32mI (24858) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24858) NimBLE: att_handle=19[0m
+
+[0;32mI (24882) ble: App ghi: power=1 mode=0 hue=160 sat=201 bright=123 sens=128[0m
+[0;32mI (24953) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24953) NimBLE: att_handle=19[0m
+
+[0;32mI (24979) ble: App ghi: power=1 mode=0 hue=160 sat=207 bright=123 sens=128[0m
+[0;32mI (25028) ble: App ghi: power=1 mode=0 hue=160 sat=211 bright=123 sens=128[0m
+[0;32mI (25029) ble: App ghi: power=1 mode=0 hue=160 sat=215 bright=123 sens=128[0m
+[0;32mI (25052) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25052) NimBLE: att_handle=19[0m
+
+[0;32mI (25077) ble: App ghi: power=1 mode=0 hue=160 sat=217 bright=123 sens=128[0m
+[0;32mI (25145) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25145) NimBLE: att_handle=19[0m
+
+[0;32mI (25175) ble: App ghi: power=1 mode=0 hue=160 sat=219 bright=123 sens=128[0m
+[0;32mI (25223) ble: App ghi: power=1 mode=0 hue=160 sat=221 bright=123 sens=128[0m
+[0;32mI (25242) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25242) NimBLE: att_handle=19[0m
+
+[0;32mI (25272) ble: App ghi: power=1 mode=0 hue=160 sat=224 bright=123 sens=128[0m
+[0;32mI (25321) ble: App ghi: power=1 mode=0 hue=160 sat=227 bright=123 sens=128[0m
+[0;32mI (25338) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25338) NimBLE: att_handle=19[0m
+
+[0;32mI (25369) ble: App ghi: power=1 mode=0 hue=160 sat=234 bright=123 sens=128[0m
+[0;32mI (25433) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25433) NimBLE: att_handle=19[0m
+
+[0;32mI (25442) beat: low=5219 mean=2963 thr=6000[0m
+[0;32mI (25467) ble: App ghi: power=1 mode=0 hue=160 sat=240 bright=123 sens=128[0m
+[0;32mI (25497) dsp: FFT 22223 us, peak x1000=60, agc x1000=133[0m
+[0;32mI (25516) ble: App ghi: power=1 mode=0 hue=160 sat=245 bright=123 sens=128[0m
+[0;32mI (25530) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25530) NimBLE: att_handle=19[0m
+
+[0;32mI (25613) ble: App ghi: power=1 mode=0 hue=160 sat=248 bright=123 sens=128[0m
+[0;32mI (25626) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25626) NimBLE: att_handle=19[0m
+
+[0;32mI (25662) ble: App ghi: power=1 mode=0 hue=160 sat=248 bright=123 sens=128[0m
+[0;32mI (25721) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25721) NimBLE: att_handle=19[0m
+
+[0;32mI (25817) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25817) NimBLE: att_handle=19[0m
+
+[0;32mI (25857) ble: App ghi: power=1 mode=0 hue=160 sat=248 bright=123 sens=128[0m
+[0;32mI (25906) ble: App ghi: power=1 mode=0 hue=160 sat=243 bright=123 sens=128[0m
+[0;32mI (25914) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25914) NimBLE: att_handle=19[0m
+
+[0;32mI (25954) ble: App ghi: power=1 mode=0 hue=160 sat=234 bright=123 sens=128[0m
+[0;32mI (26003) ble: App ghi: power=1 mode=0 hue=160 sat=230 bright=123 sens=128[0m
+[0;32mI (26010) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26010) NimBLE: att_handle=19[0m
+
+[0;32mI (26052) ble: App ghi: power=1 mode=0 hue=160 sat=227 bright=123 sens=128[0m
+[0;32mI (26105) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26105) NimBLE: att_handle=19[0m
+
+[0;32mI (26149) ble: App ghi: power=1 mode=0 hue=160 sat=226 bright=123 sens=128[0m
+[0;32mI (26201) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26201) NimBLE: att_handle=19[0m
+
+[0;32mI (26247) ble: App ghi: power=1 mode=0 hue=160 sat=226 bright=123 sens=128[0m
+[0;32mI (26296) ble: App ghi: power=1 mode=0 hue=160 sat=226 bright=123 sens=128[0m
+[0;32mI (26298) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26298) NimBLE: att_handle=19[0m
+
+[0;32mI (26393) ble: App ghi: power=1 mode=0 hue=160 sat=225 bright=123 sens=128[0m
+[0;32mI (26394) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26394) NimBLE: att_handle=19[0m
+
+[0;32mI (26443) ble: App ghi: power=1 mode=0 hue=160 sat=223 bright=123 sens=128[0m
+[0;32mI (26466) beat: low=1861 mean=2611 thr=6000[0m
+[0;32mI (26490) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26490) NimBLE: att_handle=19[0m
+
+[0;32mI (26539) ble: App ghi: power=1 mode=0 hue=160 sat=222 bright=123 sens=128[0m
+[0;32mI (26585) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26585) NimBLE: att_handle=19[0m
+
+[0;32mI (26681) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26681) NimBLE: att_handle=19[0m
+
+[0;32mI (26777) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26777) NimBLE: att_handle=19[0m
+
+[0;32mI (26873) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26873) NimBLE: att_handle=19[0m
+
+[0;32mI (26969) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26969) NimBLE: att_handle=19[0m
+
+[0;32mI (27027) ble: App ghi: power=1 mode=0 hue=151 sat=222 bright=123 sens=128[0m
+[0;32mI (27065) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27065) NimBLE: att_handle=19[0m
+
+[0;32mI (27076) ble: App ghi: power=1 mode=0 hue=140 sat=222 bright=123 sens=128[0m
+[0;32mI (27124) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=128[0m
+[0;32mI (27161) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27161) NimBLE: att_handle=19[0m
+
+[0;32mI (27222) ble: App ghi: power=1 mode=0 hue=128 sat=222 bright=123 sens=128[0m
+[0;32mI (27223) ble: App ghi: power=1 mode=0 hue=122 sat=222 bright=123 sens=128[0m
+[0;32mI (27228) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27229) NimBLE: att_handle=19[0m
+
+[0;32mI (27271) ble: App ghi: power=1 mode=0 hue=116 sat=222 bright=123 sens=128[0m
+[0;32mI (27319) ble: App ghi: power=1 mode=0 hue=113 sat=222 bright=123 sens=128[0m
+[0;32mI (27322) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27322) NimBLE: att_handle=19[0m
+
+[0;32mI (27368) ble: App ghi: power=1 mode=0 hue=111 sat=222 bright=123 sens=128[0m
+[0;32mI (27417) ble: App ghi: power=1 mode=0 hue=108 sat=222 bright=123 sens=128[0m
+[0;32mI (27418) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27418) NimBLE: att_handle=19[0m
+
+[0;32mI (27490) beat: low=1796 mean=2733 thr=6000[0m
+[0;32mI (27514) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27514) ble: App ghi: power=1 mode=0 hue=105 sat=222 bright=123 sens=128[0m
+[0;32mI (27515) NimBLE: att_handle=19[0m
+
+[0;32mI (27545) dsp: FFT 22208 us, peak x1000=48, agc x1000=100[0m
+[0;32mI (27609) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27609) NimBLE: att_handle=19[0m
+
+[0;32mI (27612) ble: App ghi: power=1 mode=0 hue=104 sat=222 bright=123 sens=128[0m
+[0;32mI (27661) ble: App ghi: power=1 mode=0 hue=102 sat=222 bright=123 sens=128[0m
+[0;32mI (27705) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27705) NimBLE: att_handle=19[0m
+
+[0;32mI (27758) ble: App ghi: power=1 mode=0 hue=100 sat=222 bright=123 sens=128[0m
+[0;32mI (27801) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27801) NimBLE: att_handle=19[0m
+
+[0;32mI (27807) ble: App ghi: power=1 mode=0 hue=98 sat=222 bright=123 sens=128[0m
+[0;32mI (27856) ble: App ghi: power=1 mode=0 hue=94 sat=222 bright=123 sens=128[0m
+[0;32mI (27897) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27897) NimBLE: att_handle=19[0m
+
+[0;32mI (27953) ble: App ghi: power=1 mode=0 hue=92 sat=222 bright=123 sens=128[0m
+[0;32mI (27993) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27993) NimBLE: att_handle=19[0m
+
+[0;32mI (28002) ble: App ghi: power=1 mode=0 hue=88 sat=222 bright=123 sens=128[0m
+[0;32mI (28089) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28089) NimBLE: att_handle=19[0m
+
+[0;32mI (28099) ble: App ghi: power=1 mode=0 hue=84 sat=222 bright=123 sens=128[0m
+[0;32mI (28148) ble: App ghi: power=1 mode=0 hue=79 sat=222 bright=123 sens=128[0m
+[0;32mI (28185) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28185) NimBLE: att_handle=19[0m
+
+[0;32mI (28246) ble: App ghi: power=1 mode=0 hue=74 sat=222 bright=123 sens=128[0m
+[0;32mI (28281) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28281) NimBLE: att_handle=19[0m
+
+[0;32mI (28343) ble: App ghi: power=1 mode=0 hue=69 sat=222 bright=123 sens=128[0m
+[0;32mI (28377) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28377) NimBLE: att_handle=19[0m
+
+[0;32mI (28393) ble: App ghi: power=1 mode=0 hue=65 sat=222 bright=123 sens=128[0m
+[0;32mI (28473) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28473) NimBLE: att_handle=19[0m
+
+[0;32mI (28490) ble: App ghi: power=1 mode=0 hue=61 sat=222 bright=123 sens=128[0m
+[0;32mI (28514) beat: low=1990 mean=2655 thr=6000[0m
+[0;32mI (28538) ble: App ghi: power=1 mode=0 hue=57 sat=222 bright=123 sens=128[0m
+[0;32mI (28569) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28569) NimBLE: att_handle=19[0m
+
+[0;32mI (28636) ble: App ghi: power=1 mode=0 hue=51 sat=222 bright=123 sens=128[0m
+[0;32mI (28665) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28665) NimBLE: att_handle=19[0m
+
+[0;32mI (28685) ble: App ghi: power=1 mode=0 hue=44 sat=222 bright=123 sens=128[0m
+[0;32mI (28761) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28761) NimBLE: att_handle=19[0m
+
+[0;32mI (28782) ble: App ghi: power=1 mode=0 hue=38 sat=222 bright=123 sens=128[0m
+[0;32mI (28857) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28857) NimBLE: att_handle=19[0m
+
+[0;32mI (28879) ble: App ghi: power=1 mode=0 hue=32 sat=222 bright=123 sens=128[0m
+[0;32mI (28880) ble: App ghi: power=1 mode=0 hue=27 sat=222 bright=123 sens=128[0m
+[0;32mI (28953) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28953) NimBLE: att_handle=19[0m
+
+[0;32mI (28977) ble: App ghi: power=1 mode=0 hue=24 sat=222 bright=123 sens=128[0m
+[0;32mI (29026) ble: App ghi: power=1 mode=0 hue=20 sat=222 bright=123 sens=128[0m
+[0;32mI (29050) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29050) NimBLE: att_handle=19[0m
+
+[0;32mI (29074) ble: App ghi: power=1 mode=0 hue=17 sat=222 bright=123 sens=128[0m
+[0;32mI (29123) ble: App ghi: power=1 mode=0 hue=16 sat=222 bright=123 sens=128[0m
+[0;32mI (29146) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29146) NimBLE: att_handle=19[0m
+
+[0;32mI (29172) ble: App ghi: power=1 mode=0 hue=14 sat=222 bright=123 sens=128[0m
+[0;32mI (29221) ble: App ghi: power=1 mode=0 hue=11 sat=222 bright=123 sens=128[0m
+[0;32mI (29242) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29242) NimBLE: att_handle=19[0m
+
+[0;32mI (29269) ble: App ghi: power=1 mode=0 hue=7 sat=222 bright=123 sens=128[0m
+[0;32mI (29337) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29337) NimBLE: att_handle=19[0m
+
+[0;32mI (29367) ble: App ghi: power=1 mode=0 hue=4 sat=222 bright=123 sens=128[0m
+[0;32mI (29416) ble: App ghi: power=1 mode=0 hue=2 sat=222 bright=123 sens=128[0m
+[0;32mI (29434) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29434) NimBLE: att_handle=19[0m
+
+[0;32mI (29465) ble: App ghi: power=1 mode=0 hue=1 sat=222 bright=123 sens=128[0m
+[0;32mI (29513) ble: App ghi: power=1 mode=0 hue=0 sat=222 bright=123 sens=128[0m
+[0;32mI (29530) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29530) NimBLE: att_handle=19[0m
+
+[0;32mI (29538) beat: low=2226 mean=2826 thr=6000[0m
+[0;32mI (29593) dsp: FFT 22190 us, peak x1000=50, agc x1000=100[0m
+[0;32mI (29625) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29625) NimBLE: att_handle=19[0m
+
+[0;32mI (29721) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29721) NimBLE: att_handle=19[0m
+
+[0;32mI (29817) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29817) NimBLE: att_handle=19[0m
+
+[0;32mI (29913) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29913) NimBLE: att_handle=19[0m
+
+[0;32mI (30009) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30009) NimBLE: att_handle=19[0m
+
+[0;32mI (30105) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30105) NimBLE: att_handle=19[0m
+
+[0;32mI (30196) ble: App ghi: power=1 mode=0 hue=6 sat=222 bright=123 sens=128[0m
+[0;32mI (30202) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30202) NimBLE: att_handle=19[0m
+
+[0;32mI (30293) ble: App ghi: power=1 mode=0 hue=24 sat=222 bright=123 sens=128[0m
+[0;32mI (30298) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30298) NimBLE: att_handle=19[0m
+
+[0;32mI (30342) ble: App ghi: power=1 mode=0 hue=51 sat=222 bright=123 sens=128[0m
+[0;32mI (30391) ble: App ghi: power=1 mode=0 hue=61 sat=222 bright=123 sens=128[0m
+[0;32mI (30394) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30394) NimBLE: att_handle=19[0m
+
+[0;32mI (30439) ble: App ghi: power=1 mode=0 hue=77 sat=222 bright=123 sens=128[0m
+[0;32mI (30489) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30489) NimBLE: att_handle=19[0m
+
+[0;32mI (30537) ble: App ghi: power=1 mode=0 hue=87 sat=222 bright=123 sens=128[0m
+[0;32mI (30562) beat: low=3054 mean=2975 thr=6000[0m
+[0;32mI (30586) ble: App ghi: power=1 mode=0 hue=104 sat=222 bright=123 sens=128[0m
+[0;32mI (30587) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30587) NimBLE: att_handle=19[0m
+
+[0;32mI (30634) ble: App ghi: power=1 mode=0 hue=117 sat=222 bright=123 sens=128[0m
+
+Task            Abs time   %CPU
+monitor        	40692		<1%
+IDLE           	5468099		18%
+Audio_Sample   	6050152		19%
+BLE_Notify     	231975		<1%
+Tmr Svc        	37989		<1%
+btController   	154801		<1%
+nimble_host    	224307		<1%
+DSP_FFT        	17728057		58%
+LED_Effect     	314490		1%
+esp_timer      	45045		<1%
+Button         	44		<1%
+
+[0;32mI (30683) ble: App ghi: power=1 mode=0 hue=132 sat=222 bright=123 sens=128[0m
+[0;33mW (30722) audio: overrun: DSP chua xong buffer 1[0m
+[0;32mI (30681) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30745) NimBLE: att_handle=19[0m
+
+[0;32mI (30746) main: FFT 22335 us (cua so 32000 us), heap free 179252[0m
+[0;32mI (30748) main: BLE: da ket noi[0m
+[0;32mI (30777) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30777) NimBLE: att_handle=19[0m
+
+[0;32mI (30781) ble: App ghi: power=1 mode=0 hue=139 sat=222 bright=123 sens=128[0m
+[0;32mI (30829) ble: App ghi: power=1 mode=0 hue=147 sat=222 bright=123 sens=128[0m
+[0;32mI (30873) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30873) NimBLE: att_handle=19[0m
+
+[0;32mI (30878) ble: App ghi: power=1 mode=0 hue=155 sat=222 bright=123 sens=128[0m
+[0;32mI (30927) ble: App ghi: power=1 mode=0 hue=157 sat=222 bright=123 sens=128[0m
+[0;32mI (30969) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30969) NimBLE: att_handle=19[0m
+
+[0;32mI (31024) ble: App ghi: power=1 mode=0 hue=160 sat=222 bright=123 sens=128[0m
+[0;32mI (31065) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31065) NimBLE: att_handle=19[0m
+
+[0;32mI (31073) ble: App ghi: power=1 mode=0 hue=161 sat=222 bright=123 sens=128[0m
+[0;32mI (31161) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31161) NimBLE: att_handle=19[0m
+
+[0;32mI (31171) ble: App ghi: power=1 mode=0 hue=161 sat=222 bright=123 sens=128[0m
+[0;32mI (31219) ble: App ghi: power=1 mode=0 hue=161 sat=222 bright=123 sens=128[0m
+[0;32mI (31257) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31257) NimBLE: att_handle=19[0m
+
+[0;32mI (31353) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31353) NimBLE: att_handle=19[0m
+
+[0;32mI (31449) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31449) NimBLE: att_handle=19[0m
+
+[0;32mI (31545) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31545) NimBLE: att_handle=19[0m
+
+[0;32mI (31586) beat: low=3376 mean=3092 thr=6000[0m
+[0;32mI (31641) dsp: FFT 22202 us, peak x1000=83, agc x1000=103[0m
+[0;32mI (31641) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31641) NimBLE: att_handle=19[0m
+
+[0;32mI (31737) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31737) NimBLE: att_handle=19[0m
+
+[0;32mI (31833) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31833) NimBLE: att_handle=19[0m
+
+[0;32mI (31929) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31929) NimBLE: att_handle=19[0m
+
+[0;32mI (32025) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32025) NimBLE: att_handle=19[0m
+
+[0;32mI (32121) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32121) NimBLE: att_handle=19[0m
+
+[0;32mI (32217) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32217) NimBLE: att_handle=19[0m
+
+[0;32mI (32313) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32313) NimBLE: att_handle=19[0m
+
+[0;32mI (32409) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32409) NimBLE: att_handle=19[0m
+
+[0;32mI (32505) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32505) NimBLE: att_handle=19[0m
+
+[0;32mI (32601) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32601) NimBLE: att_handle=19[0m
+
+[0;32mI (32610) beat: low=3652 mean=3388 thr=6000[0m
+[0;32mI (32697) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32697) NimBLE: att_handle=19[0m
+
+[0;32mI (32793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32793) NimBLE: att_handle=19[0m
+
+[0;32mI (32889) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32889) NimBLE: att_handle=19[0m
+
+[0;32mI (32985) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32985) NimBLE: att_handle=19[0m
+
+[0;32mI (32994) beat: BEAT low=7464 thr=6000[0m
+[0;32mI (33081) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33081) NimBLE: att_handle=19[0m
+
+[0;32mI (33177) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33177) NimBLE: att_handle=19[0m
+
+[0;32mI (33273) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33273) NimBLE: att_handle=19[0m
+
+[0;32mI (33316) ble: App ghi: power=1 mode=2 hue=161 sat=222 bright=123 sens=128[0m
+[0;32mI (33369) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33369) NimBLE: att_handle=19[0m
+
+[0;32mI (33465) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33465) NimBLE: att_handle=19[0m
+
+[0;32mI (33561) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33561) NimBLE: att_handle=19[0m
+
+[0;32mI (33634) beat: low=2974 mean=3363 thr=6000[0m
+[0;32mI (33658) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33658) NimBLE: att_handle=19[0m
+
+[0;32mI (33689) dsp: FFT 22240 us, peak x1000=38, agc x1000=272[0m
+[0;32mI (33753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33753) NimBLE: att_handle=19[0m
+
+[0;32mI (33849) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33849) NimBLE: att_handle=19[0m
+
+[0;32mI (33945) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33945) NimBLE: att_handle=19[0m
+
+[0;32mI (34041) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34041) NimBLE: att_handle=19[0m
+
+[0;32mI (34137) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34137) NimBLE: att_handle=19[0m
+
+[0;32mI (34233) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34233) NimBLE: att_handle=19[0m
+
+[0;32mI (34329) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34329) NimBLE: att_handle=19[0m
+
+[0;32mI (34425) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34425) NimBLE: att_handle=19[0m
+
+[0;32mI (34521) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34521) NimBLE: att_handle=19[0m
+
+[0;32mI (34617) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34617) NimBLE: att_handle=19[0m
+
+[0;32mI (34658) beat: low=2976 mean=2915 thr=6000[0m
+[0;32mI (34713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34713) NimBLE: att_handle=19[0m
+
+[0;32mI (34809) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34809) NimBLE: att_handle=19[0m
+
+[0;32mI (34905) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34905) NimBLE: att_handle=19[0m
+
+[0;32mI (35001) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35001) NimBLE: att_handle=19[0m
+
+[0;32mI (35097) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35097) NimBLE: att_handle=19[0m
+
+[0;32mI (35193) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35193) NimBLE: att_handle=19[0m
+
+[0;32mI (35289) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35289) NimBLE: att_handle=19[0m
+
+[0;32mI (35385) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35385) NimBLE: att_handle=19[0m
+
+[0;32mI (35481) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35481) NimBLE: att_handle=19[0m
+
+[0;32mI (35577) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35577) NimBLE: att_handle=19[0m
+
+[0;32mI (35673) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35673) NimBLE: att_handle=19[0m
+
+[0;32mI (35682) beat: low=3492 mean=3176 thr=6000[0m
+[0;32mI (35737) dsp: FFT 22163 us, peak x1000=101, agc x1000=330[0m
+[0;32mI (35769) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35769) NimBLE: att_handle=19[0m
+
+[0;32mI (35851) ble: App ghi: power=1 mode=2 hue=155 sat=222 bright=123 sens=128[0m
+[0;32mI (35866) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35866) NimBLE: att_handle=19[0m
+
+[0;32mI (35899) ble: App ghi: power=1 mode=2 hue=143 sat=222 bright=123 sens=128[0m
+[0;32mI (35948) ble: App ghi: power=1 mode=2 hue=133 sat=222 bright=123 sens=128[0m
+[0;32mI (35962) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35962) NimBLE: att_handle=19[0m
+
+[0;32mI (35997) ble: App ghi: power=1 mode=2 hue=131 sat=222 bright=123 sens=128[0m
+[0;32mI (36046) ble: App ghi: power=1 mode=2 hue=127 sat=222 bright=123 sens=128[0m
+[0;32mI (36058) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36058) NimBLE: att_handle=19[0m
+
+[0;32mI (36094) ble: App ghi: power=1 mode=2 hue=125 sat=222 bright=123 sens=128[0m
+[0;32mI (36153) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36153) NimBLE: att_handle=19[0m
+
+[0;32mI (36192) ble: App ghi: power=1 mode=2 hue=125 sat=222 bright=123 sens=128[0m
+[0;32mI (36241) ble: App ghi: power=1 mode=2 hue=124 sat=222 bright=123 sens=128[0m
+[0;32mI (36250) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36250) NimBLE: att_handle=19[0m
+
+[0;32mI (36289) ble: App ghi: power=1 mode=2 hue=124 sat=222 bright=123 sens=128[0m
+[0;32mI (36338) ble: App ghi: power=1 mode=2 hue=123 sat=222 bright=123 sens=128[0m
+[0;32mI (36346) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36346) NimBLE: att_handle=19[0m
+
+[0;32mI (36387) ble: App ghi: power=1 mode=2 hue=122 sat=222 bright=123 sens=128[0m
+[0;32mI (36436) ble: App ghi: power=1 mode=2 hue=120 sat=222 bright=123 sens=128[0m
+[0;32mI (36442) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36442) NimBLE: att_handle=19[0m
+
+[0;32mI (36484) ble: App ghi: power=1 mode=2 hue=117 sat=222 bright=123 sens=128[0m
+[0;32mI (36533) ble: App ghi: power=1 mode=2 hue=109 sat=222 bright=123 sens=128[0m
+[0;32mI (36538) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36538) NimBLE: att_handle=19[0m
+
+[0;32mI (36631) ble: App ghi: power=1 mode=2 hue=105 sat=222 bright=123 sens=128[0m
+[0;32mI (36631) ble: App ghi: power=1 mode=2 hue=98 sat=222 bright=123 sens=128[0m
+[0;32mI (36636) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36638) NimBLE: att_handle=19[0m
+
+[0;32mI (36706) beat: low=1881 mean=2782 thr=6000[0m
+[0;32mI (36728) ble: App ghi: power=1 mode=2 hue=95 sat=222 bright=123 sens=128[0m
+[0;32mI (36731) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36731) NimBLE: att_handle=19[0m
+
+[0;32mI (36777) ble: App ghi: power=1 mode=2 hue=93 sat=222 bright=123 sens=128[0m
+[0;32mI (36825) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36825) NimBLE: att_handle=19[0m
+
+[0;32mI (36826) ble: App ghi: power=1 mode=2 hue=88 sat=222 bright=123 sens=128[0m
+[0;32mI (36874) ble: App ghi: power=1 mode=2 hue=86 sat=222 bright=123 sens=128[0m
+[0;32mI (36921) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36921) NimBLE: att_handle=19[0m
+
+[0;32mI (36923) ble: App ghi: power=1 mode=2 hue=84 sat=222 bright=123 sens=128[0m
+[0;32mI (36972) ble: App ghi: power=1 mode=2 hue=82 sat=222 bright=123 sens=128[0m
+[0;32mI (37017) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37017) NimBLE: att_handle=19[0m
+
+[0;32mI (37113) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37113) NimBLE: att_handle=19[0m
+
+[0;32mI (37167) ble: App ghi: power=1 mode=2 hue=89 sat=222 bright=123 sens=128[0m
+[0;32mI (37209) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37209) NimBLE: att_handle=19[0m
+
+[0;32mI (37216) ble: App ghi: power=1 mode=2 hue=97 sat=222 bright=123 sens=128[0m
+[0;32mI (37264) ble: App ghi: power=1 mode=2 hue=112 sat=222 bright=123 sens=128[0m
+[0;32mI (37305) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37305) NimBLE: att_handle=19[0m
+
+[0;32mI (37362) ble: App ghi: power=1 mode=2 hue=118 sat=222 bright=123 sens=128[0m
+[0;32mI (37401) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37401) NimBLE: att_handle=19[0m
+
+[0;32mI (37411) ble: App ghi: power=1 mode=2 hue=124 sat=222 bright=123 sens=128[0m
+[0;32mI (37459) ble: App ghi: power=1 mode=2 hue=126 sat=222 bright=123 sens=128[0m
+[0;32mI (37497) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37497) NimBLE: att_handle=19[0m
+
+[0;32mI (37508) ble: App ghi: power=1 mode=2 hue=133 sat=222 bright=123 sens=128[0m
+[0;32mI (37593) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37593) NimBLE: att_handle=19[0m
+
+[0;32mI (37606) ble: App ghi: power=1 mode=2 hue=136 sat=222 bright=123 sens=128[0m
+[0;32mI (37654) ble: App ghi: power=1 mode=2 hue=140 sat=222 bright=123 sens=128[0m
+[0;32mI (37689) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37689) NimBLE: att_handle=19[0m
+
+[0;32mI (37703) ble: App ghi: power=1 mode=2 hue=141 sat=222 bright=123 sens=128[0m
+[0;32mI (37730) beat: low=3429 mean=2857 thr=6000[0m
+[0;32mI (37752) ble: App ghi: power=1 mode=2 hue=145 sat=222 bright=123 sens=128[0m
+[0;32mI (37755) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37755) NimBLE: att_handle=19[0m
+
+[0;32mI (37785) dsp: FFT 22147 us, peak x1000=102, agc x1000=239[0m
+[0;32mI (37849) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37850) ble: App ghi: power=1 mode=2 hue=148 sat=222 bright=123 sens=128[0m
+[0;32mI (37850) NimBLE: att_handle=19[0m
+
+[0;32mI (37898) ble: App ghi: power=1 mode=2 hue=152 sat=222 bright=123 sens=128[0m
+[0;32mI (37945) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37945) NimBLE: att_handle=19[0m
+
+[0;32mI (37947) ble: App ghi: power=1 mode=2 hue=153 sat=222 bright=123 sens=128[0m
+[0;32mI (38041) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38041) NimBLE: att_handle=19[0m
+
+[0;32mI (38137) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38137) NimBLE: att_handle=19[0m
+
+[0;32mI (38233) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38233) NimBLE: att_handle=19[0m
+
+[0;32mI (38329) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38329) NimBLE: att_handle=19[0m
+
+[0;32mI (38425) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38425) NimBLE: att_handle=19[0m
+
+[0;32mI (38521) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38521) NimBLE: att_handle=19[0m
+
+[0;32mI (38617) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38617) NimBLE: att_handle=19[0m
+
+[0;32mI (38713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38713) NimBLE: att_handle=19[0m
+
+[0;32mI (38754) beat: low=2718 mean=2915 thr=6000[0m
+[0;32mI (38809) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38809) NimBLE: att_handle=19[0m
+
+[0;32mI (38905) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38905) NimBLE: att_handle=19[0m
+
+[0;32mI (39001) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39001) NimBLE: att_handle=19[0m
+
+[0;32mI (39097) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39097) NimBLE: att_handle=19[0m
+
+[0;32mI (39193) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39193) NimBLE: att_handle=19[0m
+
+[0;32mI (39289) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39289) NimBLE: att_handle=19[0m
+
+[0;32mI (39385) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39385) NimBLE: att_handle=19[0m
+
+[0;32mI (39481) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39481) NimBLE: att_handle=19[0m
+
+[0;32mI (39577) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39577) NimBLE: att_handle=19[0m
+
+[0;32mI (39673) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39673) NimBLE: att_handle=19[0m
+
+[0;32mI (39769) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39769) NimBLE: att_handle=19[0m
+
+[0;32mI (39778) beat: low=3462 mean=3140 thr=6000[0m
+[0;32mI (39833) dsp: FFT 22184 us, peak x1000=67, agc x1000=173[0m
+[0;32mI (39865) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39865) NimBLE: att_handle=19[0m
+
+[0;32mI (39961) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39961) NimBLE: att_handle=19[0m
+
+[0;32mI (40057) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40057) NimBLE: att_handle=19[0m
+
+[0;32mI (40153) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40153) NimBLE: att_handle=19[0m
+
+[0;32mI (40249) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40249) NimBLE: att_handle=19[0m
+
+[0;32mI (40345) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40345) NimBLE: att_handle=19[0m
+
+[0;32mI (40441) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40441) NimBLE: att_handle=19[0m
+
+[0;32mI (40537) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40537) NimBLE: att_handle=19[0m
+
+[0;32mI (40633) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40633) NimBLE: att_handle=19[0m
+
+[0;32mI (40729) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40729) NimBLE: att_handle=19[0m
+
+
+Task            Abs time   %CPU
+monitor        	54837		<1%
+IDLE           	7171905		17%
+Audio_Sample   	8102394		20%
+BLE_Notify     	328392		<1%
+Tmr Svc        	50498		<1%
+nimble_host    	276105		<1%
+btController   	204957		<1%
+DSP_FFT        	23748756		58%
+LED_Effect     	421696		1%
+Button         	44		<1%
+esp_timer      	46712		<1%
+
+[0;32mI (40798) main: FFT 22634 us (cua so 32000 us), heap free 179284[0m
+[0;32mI (40802) beat: low=3432 mean=2841 thr=6000[0m
+[0;32mI (40831) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40831) NimBLE: att_handle=19[0m
+
+[0;32mI (40857) main: BLE: da ket noi[0m
+[0;32mI (40921) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40921) NimBLE: att_handle=19[0m
+
+[0;32mI (41017) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41017) NimBLE: att_handle=19[0m
+
+[0;32mI (41113) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41113) NimBLE: att_handle=19[0m
+
+[0;32mI (41209) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41209) NimBLE: att_handle=19[0m
+
+[0;32mI (41305) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41305) NimBLE: att_handle=19[0m
+
+[0;32mI (41401) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41401) NimBLE: att_handle=19[0m
+
+[0;32mI (41497) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41497) NimBLE: att_handle=19[0m
+
+[0;32mI (41593) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41593) NimBLE: att_handle=19[0m
+
+[0;32mI (41689) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41689) NimBLE: att_handle=19[0m
+
+[0;32mI (41785) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41785) NimBLE: att_handle=19[0m
+
+[0;32mI (41826) beat: low=3471 mean=2990 thr=6000[0m
+[0;32mI (41881) dsp: FFT 22179 us, peak x1000=84, agc x1000=126[0m
+[0;32mI (41881) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41881) NimBLE: att_handle=19[0m
+
+[0;32mI (41977) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41977) NimBLE: att_handle=19[0m
+
+[0;32mI (42073) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42073) NimBLE: att_handle=19[0m
+
+[0;32mI (42169) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42169) NimBLE: att_handle=19[0m
+
+[0;32mI (42265) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42265) NimBLE: att_handle=19[0m
+
+[0;32mI (42286) ble: App ghi: power=1 mode=1 hue=153 sat=222 bright=123 sens=128[0m
+[0;32mI (42361) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42361) NimBLE: att_handle=19[0m
+
+[0;32mI (42457) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42457) NimBLE: att_handle=19[0m
+
+[0;32mI (42553) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42553) NimBLE: att_handle=19[0m
+
+[0;32mI (42649) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42649) NimBLE: att_handle=19[0m
+
+[0;32mI (42745) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42745) NimBLE: att_handle=19[0m
+
+[0;32mI (42841) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42841) NimBLE: att_handle=19[0m
+
+[0;32mI (42850) beat: low=2788 mean=2953 thr=6000[0m
+[0;32mI (42937) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42937) NimBLE: att_handle=19[0m
+
+[0;32mI (43033) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43033) NimBLE: att_handle=19[0m
+
+[0;32mI (43129) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43129) NimBLE: att_handle=19[0m
+
+[0;32mI (43225) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43225) NimBLE: att_handle=19[0m
+
+[0;32mI (43310) ble: App ghi: power=1 mode=1 hue=148 sat=222 bright=123 sens=128[0m
+[0;32mI (43322) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43322) NimBLE: att_handle=19[0m
+
+[0;32mI (43407) ble: App ghi: power=1 mode=1 hue=153 sat=222 bright=123 sens=128[0m
+[0;32mI (43408) ble: App ghi: power=1 mode=1 hue=158 sat=222 bright=123 sens=128[0m
+[0;32mI (43420) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43420) NimBLE: att_handle=19[0m
+
+[0;32mI (43505) ble: App ghi: power=1 mode=1 hue=161 sat=222 bright=123 sens=128[0m
+[0;32mI (43514) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43514) NimBLE: att_handle=19[0m
+
+[0;32mI (43553) ble: App ghi: power=1 mode=1 hue=165 sat=222 bright=123 sens=128[0m
+[0;32mI (43609) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43609) NimBLE: att_handle=19[0m
+
+[0;32mI (43634) beat: BEAT low=7760 thr=6000[0m
+[0;32mI (43651) ble: App ghi: power=1 mode=1 hue=169 sat=222 bright=123 sens=128[0m
+[0;32mI (43700) ble: App ghi: power=1 mode=1 hue=171 sat=222 bright=123 sens=128[0m
+[0;32mI (43706) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43706) NimBLE: att_handle=19[0m
+
+[0;32mI (43748) ble: App ghi: power=1 mode=1 hue=171 sat=222 bright=123 sens=128[0m
+[0;32mI (43801) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43801) NimBLE: att_handle=19[0m
+
+[0;32mI (43874) beat: low=4108 mean=3655 thr=6000[0m
+[0;32mI (43895) ble: App ghi: power=1 mode=1 hue=168 sat=222 bright=123 sens=128[0m
+[0;32mI (43899) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43899) NimBLE: att_handle=19[0m
+
+[0;32mI (43929) dsp: FFT 22260 us, peak x1000=63, agc x1000=117[0m
+[0;32mI (43943) ble: App ghi: power=1 mode=1 hue=157 sat=222 bright=123 sens=128[0m
+[0;32mI (43993) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43993) NimBLE: att_handle=19[0m
+
+[0;32mI (44041) ble: App ghi: power=1 mode=1 hue=152 sat=222 bright=123 sens=128[0m
+[0;32mI (44089) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44090) ble: App ghi: power=1 mode=1 hue=147 sat=222 bright=123 sens=128[0m
+[0;32mI (44089) NimBLE: att_handle=19[0m
+
+[0;32mI (44138) ble: App ghi: power=1 mode=1 hue=145 sat=222 bright=123 sens=128[0m
+[0;32mI (44178) beat: BEAT low=6195 thr=6000[0m
+[0;32mI (44186) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44186) NimBLE: att_handle=19[0m
+
+[0;32mI (44236) ble: App ghi: power=1 mode=1 hue=144 sat=222 bright=123 sens=128[0m
+[0;32mI (44281) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44281) NimBLE: att_handle=19[0m
+
+[0;32mI (44285) ble: App ghi: power=1 mode=1 hue=142 sat=222 bright=123 sens=128[0m
+[0;32mI (44354) beat: BEAT low=6464 thr=6000[0m
+[0;32mI (44377) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44378) NimBLE: att_handle=19[0m
+
+[0;32mI (44382) ble: App ghi: power=1 mode=1 hue=139 sat=222 bright=123 sens=128[0m
+[0;32mI (44473) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44473) NimBLE: att_handle=19[0m
+
+[0;32mI (44480) ble: App ghi: power=1 mode=1 hue=137 sat=222 bright=123 sens=128[0m
+[0;32mI (44481) ble: App ghi: power=1 mode=1 hue=135 sat=222 bright=123 sens=128[0m
+[0;32mI (44498) beat: BEAT low=6567 thr=6000[0m
+[0;32mI (44528) ble: App ghi: power=1 mode=1 hue=132 sat=222 bright=123 sens=128[0m
+[0;32mI (44569) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44569) NimBLE: att_handle=19[0m
+
+[0;32mI (44626) ble: App ghi: power=1 mode=1 hue=130 sat=222 bright=123 sens=128[0m
+[0;32mI (44665) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44665) NimBLE: att_handle=19[0m
+
+[0;32mI (44675) ble: App ghi: power=1 mode=1 hue=123 sat=222 bright=123 sens=128[0m
+[0;32mI (44690) beat: BEAT low=6225 thr=6086[0m
+[0;32mI (44723) ble: App ghi: power=1 mode=1 hue=114 sat=222 bright=123 sens=128[0m
+[0;32mI (44761) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44761) NimBLE: att_handle=19[0m
+
+[0;32mI (44772) ble: App ghi: power=1 mode=1 hue=113 sat=222 bright=123 sens=128[0m
+[0;32mI (44821) ble: App ghi: power=1 mode=1 hue=107 sat=222 bright=123 sens=128[0m
+[0;32mI (44857) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44857) NimBLE: att_handle=19[0m
+
+[0;32mI (44870) ble: App ghi: power=1 mode=1 hue=99 sat=222 bright=123 sens=128[0m
+[0;32mI (44882) beat: BEAT low=6844 thr=6508[0m
+[0;32mI (44898) beat: low=7433 mean=4486 thr=6600[0m
+[0;32mI (44918) ble: App ghi: power=1 mode=1 hue=95 sat=222 bright=123 sens=128[0m
+[0;32mI (44953) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44953) NimBLE: att_handle=19[0m
+
+[0;32mI (44967) ble: App ghi: power=1 mode=1 hue=93 sat=222 bright=123 sens=128[0m
+[0;32mI (45016) ble: App ghi: power=1 mode=1 hue=92 sat=222 bright=123 sens=128[0m
+[0;32mI (45049) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45049) NimBLE: att_handle=19[0m
+
+[0;32mI (45058) beat: BEAT low=7358 thr=7146[0m
+[0;32mI (45113) ble: App ghi: power=1 mode=1 hue=94 sat=222 bright=123 sens=128[0m
+[0;32mI (45145) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45145) NimBLE: att_handle=19[0m
+
+[0;32mI (45211) ble: App ghi: power=1 mode=1 hue=109 sat=222 bright=123 sens=128[0m
+[0;32mI (45241) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45241) NimBLE: att_handle=19[0m
+
+[0;32mI (45260) ble: App ghi: power=1 mode=1 hue=128 sat=222 bright=123 sens=128[0m
+[0;32mI (45308) ble: App ghi: power=1 mode=1 hue=138 sat=222 bright=123 sens=128[0m
+[0;32mI (45337) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45337) NimBLE: att_handle=19[0m
+
+[0;32mI (45406) ble: App ghi: power=1 mode=1 hue=141 sat=222 bright=123 sens=128[0m
+[0;32mI (45433) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45433) NimBLE: att_handle=19[0m
+
+[0;32mI (45456) ble: App ghi: power=1 mode=1 hue=141 sat=222 bright=123 sens=128[0m
+[0;32mI (45474) beat: BEAT low=8968 thr=7783[0m
+[0;32mI (45529) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45529) NimBLE: att_handle=19[0m
+
+[0;32mI (45618) beat: BEAT low=8086 thr=8056[0m
+[0;32mI (45626) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45626) NimBLE: att_handle=19[0m
+
+[0;32mI (45721) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45721) NimBLE: att_handle=19[0m
+
+[0;32mI (45747) ble: App ghi: power=1 mode=0 hue=141 sat=222 bright=123 sens=128[0m
+[0;32mI (45794) beat: BEAT low=9007 thr=8173[0m
+[0;32mI (45818) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45818) NimBLE: att_handle=19[0m
+
+[0;32mI (45913) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45913) NimBLE: att_handle=19[0m
+
+[0;32mI (45922) beat: low=4574 mean=5889 thr=8189[0m
+[0;32mI (45977) dsp: FFT 22161 us, peak x1000=86, agc x1000=174[0m
+[0;32mI (46009) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46009) NimBLE: att_handle=19[0m
+
+[0;32mI (46105) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46105) NimBLE: att_handle=19[0m
+
+[0;32mI (46201) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46201) NimBLE: att_handle=19[0m
+
+[0;32mI (46297) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46297) NimBLE: att_handle=19[0m
+
+[0;32mI (46393) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46393) NimBLE: att_handle=19[0m
+
+[0;32mI (46489) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46489) NimBLE: att_handle=19[0m
+
+[0;32mI (46585) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46585) NimBLE: att_handle=19[0m
+
+[0;32mI (46681) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46681) NimBLE: att_handle=19[0m
+
+[0;32mI (46777) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46777) NimBLE: att_handle=19[0m
+
+[0;32mI (46873) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46873) NimBLE: att_handle=19[0m
+
+[0;32mI (46946) beat: low=2753 mean=3747 thr=6000[0m
+[0;32mI (46970) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46970) NimBLE: att_handle=19[0m
+
+[0;32mI (47065) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47065) NimBLE: att_handle=19[0m
+
+[0;32mI (47161) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47161) NimBLE: att_handle=19[0m
+
+[0;32mI (47257) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47257) NimBLE: att_handle=19[0m
+
+[0;32mI (47353) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47353) NimBLE: att_handle=19[0m
+
+[0;32mI (47449) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47449) NimBLE: att_handle=19[0m
+
+[0;32mI (47545) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47545) NimBLE: att_handle=19[0m
+
+[0;32mI (47641) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47641) NimBLE: att_handle=19[0m
+
+[0;32mI (47737) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47737) NimBLE: att_handle=19[0m
+
+[0;32mI (47833) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47833) NimBLE: att_handle=19[0m
+
+[0;32mI (47929) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47929) NimBLE: att_handle=19[0m
+
+[0;32mI (47970) beat: low=3018 mean=3350 thr=6000[0m
+[0;32mI (47990) ble: App ghi: power=1 mode=0 hue=142 sat=222 bright=123 sens=128[0m
+[0;32mI (47995) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47995) NimBLE: att_handle=19[0m
+
+[0;32mI (48025) dsp: FFT 22187 us, peak x1000=94, agc x1000=126[0m
+[0;32mI (48038) ble: App ghi: power=1 mode=0 hue=147 sat=222 bright=123 sens=128[0m
+[0;32mI (48089) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48089) NimBLE: att_handle=19[0m
+
+[0;32mI (48136) ble: App ghi: power=1 mode=0 hue=153 sat=222 bright=123 sens=128[0m
+[0;32mI (48185) ble: App ghi: power=1 mode=0 hue=154 sat=222 bright=123 sens=128[0m
+[0;32mI (48186) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48186) NimBLE: att_handle=19[0m
+
+[0;32mI (48233) ble: App ghi: power=1 mode=0 hue=155 sat=222 bright=123 sens=128[0m
+[0;32mI (48281) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48281) NimBLE: att_handle=19[0m
+
+[0;32mI (48331) ble: App ghi: power=1 mode=0 hue=153 sat=222 bright=123 sens=128[0m
+[0;32mI (48377) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48377) NimBLE: att_handle=19[0m
+
+[0;32mI (48428) ble: App ghi: power=1 mode=0 hue=148 sat=222 bright=123 sens=128[0m
+[0;32mI (48466) beat: BEAT low=6014 thr=6000[0m
+[0;32mI (48474) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48474) NimBLE: att_handle=19[0m
+
+[0;32mI (48478) ble: App ghi: power=1 mode=0 hue=137 sat=222 bright=123 sens=128[0m
+[0;32mI (48569) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48569) NimBLE: att_handle=19[0m
+
+[0;32mI (48575) ble: App ghi: power=1 mode=0 hue=131 sat=222 bright=123 sens=128[0m
+[0;32mI (48575) ble: App ghi: power=1 mode=0 hue=130 sat=222 bright=123 sens=128[0m
+[0;32mI (48665) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48665) NimBLE: att_handle=19[0m
+
+[0;32mI (48761) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48761) NimBLE: att_handle=19[0m
+
+[0;32mI (48857) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48857) NimBLE: att_handle=19[0m
+
+[0;32mI (48867) ble: App ghi: power=1 mode=0 hue=131 sat=222 bright=123 sens=128[0m
+[0;32mI (48953) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48953) NimBLE: att_handle=19[0m
+
+[0;32mI (48965) ble: App ghi: power=1 mode=0 hue=132 sat=222 bright=123 sens=128[0m
+[0;32mI (48994) beat: low=2920 mean=3838 thr=6000[0m
+[0;32mI (49049) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49049) NimBLE: att_handle=19[0m
+
+[0;32mI (49062) ble: App ghi: power=1 mode=0 hue=135 sat=222 bright=123 sens=128[0m
+[0;32mI (49111) ble: App ghi: power=1 mode=0 hue=137 sat=222 bright=123 sens=128[0m
+[0;32mI (49145) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49145) NimBLE: att_handle=19[0m
+
+[0;32mI (49160) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=128[0m
+[0;32mI (49241) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49241) NimBLE: att_handle=19[0m
+
+[0;32mI (49306) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=128[0m
+[0;32mI (49337) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49337) NimBLE: att_handle=19[0m
+
+[0;32mI (49433) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49433) NimBLE: att_handle=19[0m
+
+[0;32mI (49529) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49529) NimBLE: att_handle=19[0m
+
+[0;32mI (49625) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49625) NimBLE: att_handle=19[0m
+
+[0;32mI (49721) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49721) NimBLE: att_handle=19[0m
+
+[0;32mI (49817) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49817) NimBLE: att_handle=19[0m
+
+[0;32mI (49913) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49913) NimBLE: att_handle=19[0m
+
+[0;32mI (50009) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50009) NimBLE: att_handle=19[0m
+
+[0;32mI (50018) beat: low=1816 mean=3463 thr=6000[0m
+[0;32mI (50073) dsp: FFT 22190 us, peak x1000=65, agc x1000=117[0m
+[0;32mI (50105) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50105) NimBLE: att_handle=19[0m
+
+[0;32mI (50201) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50201) NimBLE: att_handle=19[0m
+
+[0;32mI (50297) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50297) NimBLE: att_handle=19[0m
+
+[0;32mI (50393) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50393) NimBLE: att_handle=19[0m
+
+[0;32mI (50489) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50489) NimBLE: att_handle=19[0m
+
+[0;32mI (50585) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50585) NimBLE: att_handle=19[0m
+
+[0;32mI (50681) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50681) NimBLE: att_handle=19[0m
+
+[0;32mI (50777) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50777) NimBLE: att_handle=19[0m
+
+[0;32mI (50873) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50873) NimBLE: att_handle=19[0m
+
+
+Task            Abs time   %CPU
+monitor        	68295		<1%
+IDLE           	8867902		17%
+Audio_Sample   	10164686		20%
+BLE_Notify     	422468		<1%
+Tmr Svc        	63699		<1%
+esp_timer      	48244		<1%
+DSP_FFT        	29769337		58%
+btController   	257686		<1%
+LED_Effect     	530325		1%
+nimble_host    	326662		<1%
+Button         	44		<1%
+
+[0;32mI (50937) main: FFT 22537 us (cua so 32000 us), heap free 179284[0m
+[0;32mI (50938) main: BLE: da ket noi[0m
+[0;32mI (50969) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50969) NimBLE: att_handle=19[0m
+
+[0;32mI (51042) beat: low=4621 mean=3591 thr=6000[0m
+[0;32mI (51058) beat: BEAT low=6658 thr=6000[0m
+[0;32mI (51066) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51066) NimBLE: att_handle=19[0m
+
+[0;32mI (51161) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51161) NimBLE: att_handle=19[0m
+
+[0;32mI (51257) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51257) NimBLE: att_handle=19[0m
+
+[0;32mI (51314) beat: BEAT low=6016 thr=6000[0m
+[0;32mI (51353) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51353) NimBLE: att_handle=19[0m
+
+[0;32mI (51449) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51449) NimBLE: att_handle=19[0m
+
+[0;32mI (51474) beat: BEAT low=6793 thr=6078[0m
+[0;32mI (51545) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51545) NimBLE: att_handle=19[0m
+
+[0;32mI (51618) beat: BEAT low=7280 thr=6291[0m
+[0;32mI (51642) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51642) NimBLE: att_handle=19[0m
+
+[0;32mI (51737) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51737) NimBLE: att_handle=19[0m
+
+[0;32mI (51833) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51833) NimBLE: att_handle=19[0m
+
+[0;32mI (51929) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51929) NimBLE: att_handle=19[0m
+
+[0;32mI (52025) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52025) NimBLE: att_handle=19[0m
+
+[0;32mI (52066) beat: low=5929 mean=5011 thr=6860[0m
+[0;32mI (52121) dsp: FFT 22146 us, peak x1000=75, agc x1000=140[0m
+[0;32mI (52121) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52121) NimBLE: att_handle=19[0m
+
+[0;32mI (52217) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52217) NimBLE: att_handle=19[0m
+
+[0;32mI (52313) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52313) NimBLE: att_handle=19[0m
+
+[0;32mI (52409) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52409) NimBLE: att_handle=19[0m
+
+[0;32mI (52505) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52505) NimBLE: att_handle=19[0m
+
+[0;32mI (52601) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52601) NimBLE: att_handle=19[0m
+
+[0;32mI (52674) beat: BEAT low=7297 thr=6416[0m
+[0;32mI (52698) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52698) NimBLE: att_handle=19[0m
+
+[0;32mI (52793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52793) NimBLE: att_handle=19[0m
+
+[0;32mI (52850) beat: BEAT low=6635 thr=6000[0m
+[0;32mI (52889) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52889) NimBLE: att_handle=19[0m
+
+[0;32mI (52913) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=132[0m
+[0;32mI (52985) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52985) NimBLE: att_handle=19[0m
+
+[0;32mI (53011) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=153[0m
+[0;32mI (53060) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=169[0m
+[0;32mI (53082) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53082) NimBLE: att_handle=19[0m
+
+[0;32mI (53090) beat: BEAT low=7110 thr=6409[0m
+[0;32mI (53091) beat: low=7110 mean=4194 thr=6409[0m
+[0;32mI (53109) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=179[0m
+[0;32mI (53177) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53177) NimBLE: att_handle=19[0m
+
+[0;32mI (53206) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=186[0m
+[0;32mI (53250) beat: BEAT low=8100 thr=7412[0m
+[0;32mI (53255) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=192[0m
+[0;32mI (53275) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53275) NimBLE: att_handle=19[0m
+
+[0;32mI (53303) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=197[0m
+[0;32mI (53369) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53369) NimBLE: att_handle=19[0m
+
+[0;32mI (53401) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=202[0m
+[0;32mI (53450) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=205[0m
+[0;32mI (53466) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53466) NimBLE: att_handle=19[0m
+
+[0;32mI (53499) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=207[0m
+[0;32mI (53522) beat: BEAT low=8500 thr=8431[0m
+[0;32mI (53547) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=208[0m
+[0;32mI (53562) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53562) NimBLE: att_handle=19[0m
+
+[0;32mI (53645) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=209[0m
+[0;32mI (53658) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53658) NimBLE: att_handle=19[0m
+
+[0;32mI (53714) beat: BEAT low=13169 thr=8653[0m
+[0;32mI (53743) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=211[0m
+[0;32mI (53744) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=214[0m
+[0;32mI (53756) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53757) NimBLE: att_handle=19[0m
+
+[0;32mI (53840) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=219[0m
+[0;32mI (53850) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53850) NimBLE: att_handle=19[0m
+
+[0;32mI (53937) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=224[0m
+[0;32mI (53946) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53946) NimBLE: att_handle=19[0m
+
+[0;32mI (53986) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=228[0m
+[0;32mI (54035) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=232[0m
+[0;32mI (54042) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54042) NimBLE: att_handle=19[0m
+
+[0;32mI (54114) beat: low=6518 mean=5627 thr=9496[0m
+[0;32mI (54132) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=236[0m
+[0;32mI (54139) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54139) NimBLE: att_handle=19[0m
+
+[0;32mI (54169) dsp: FFT 22261 us, peak x1000=65, agc x1000=165[0m
+[0;32mI (54181) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=239[0m
+[0;32mI (54233) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54233) NimBLE: att_handle=19[0m
+
+[0;32mI (54279) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=242[0m
+[0;32mI (54327) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=245[0m
+[0;32mI (54330) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54330) NimBLE: att_handle=19[0m
+
+[0;32mI (54376) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=248[0m
+[0;32mI (54425) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=249[0m
+[0;32mI (54426) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54426) NimBLE: att_handle=19[0m
+
+[0;32mI (54434) beat: BEAT low=13053 thr=8540[0m
+[0;32mI (54521) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54521) NimBLE: att_handle=19[0m
+
+[0;32mI (54571) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=247[0m
+[0;32mI (54617) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54617) NimBLE: att_handle=19[0m
+
+[0;32mI (54620) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=237[0m
+[0;32mI (54668) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=225[0m
+[0;32mI (54713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54713) NimBLE: att_handle=19[0m
+
+[0;32mI (54717) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=215[0m
+[0;32mI (54809) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54809) NimBLE: att_handle=19[0m
+
+[0;32mI (54815) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=206[0m
+[0;32mI (54863) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=195[0m
+[0;32mI (54905) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54905) NimBLE: att_handle=19[0m
+
+[0;32mI (54961) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=179[0m
+[0;32mI (55001) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55001) NimBLE: att_handle=19[0m
+
+[0;32mI (55010) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=156[0m
+[0;32mI (55026) beat: BEAT low=7805 thr=7396[0m
+[0;32mI (55059) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=136[0m
+[0;32mI (55097) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55097) NimBLE: att_handle=19[0m
+
+[0;32mI (55107) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=95[0m
+[0;32mI (55138) beat: low=2371 mean=4945 thr=8121[0m
+[0;32mI (55156) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=63[0m
+[0;32mI (55163) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55163) NimBLE: att_handle=19[0m
+
+[0;32mI (55253) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=41[0m
+[0;32mI (55258) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55258) NimBLE: att_handle=19[0m
+
+[0;32mI (55302) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=27[0m
+[0;32mI (55351) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=23[0m
+[0;32mI (55354) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55354) NimBLE: att_handle=19[0m
+
+[0;32mI (55449) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=19[0m
+[0;32mI (55449) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=17[0m
+[0;32mI (55452) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55481) NimBLE: att_handle=19[0m
+
+[0;32mI (55506) beat: BEAT low=7330 thr=7120[0m
+[0;32mI (55545) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55545) NimBLE: att_handle=19[0m
+
+[0;32mI (55546) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=16[0m
+[0;32mI (55641) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55641) NimBLE: att_handle=19[0m
+
+[0;32mI (55643) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=14[0m
+[0;32mI (55666) beat: BEAT low=10539 thr=7997[0m
+[0;32mI (55692) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=10[0m
+[0;32mI (55737) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55737) NimBLE: att_handle=19[0m
+
+[0;32mI (55741) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=4[0m
+[0;32mI (55833) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55833) NimBLE: att_handle=19[0m
+
+[0;32mI (55838) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=0[0m
+[0;32mI (55906) beat: BEAT low=10179 thr=8812[0m
+[0;32mI (55930) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55930) NimBLE: att_handle=19[0m
+
+[0;32mI (56025) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56025) NimBLE: att_handle=19[0m
+
+[0;32mI (56121) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56121) NimBLE: att_handle=19[0m
+
+[0;32mI (56162) beat: low=3340 mean=5352 thr=8714[0m
+[0;32mI (56217) dsp: FFT 22213 us, peak x1000=60, agc x1000=156[0m
+[0;32mI (56217) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56217) NimBLE: att_handle=19[0m
+
+[0;32mI (56313) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56313) NimBLE: att_handle=19[0m
+
+[0;32mI (56386) beat: BEAT low=9906 thr=8892[0m
+[0;32mI (56410) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56410) NimBLE: att_handle=19[0m
+
+[0;32mI (56505) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56505) NimBLE: att_handle=19[0m
+
+[0;32mI (56522) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=14[0m
+[0;32mI (56570) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=47[0m
+[0;32mI (56594) beat: BEAT low=9320 thr=8851[0m
+[0;32mI (56601) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56602) NimBLE: att_handle=19[0m
+
+[0;32mI (56619) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=74[0m
+[0;32mI (56667) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=95[0m
+[0;32mI (56697) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56697) NimBLE: att_handle=19[0m
+
+[0;32mI (56765) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=113[0m
+[0;32mI (56793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56793) NimBLE: att_handle=19[0m
+
+[0;32mI (56862) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=128[0m
+[0;32mI (56889) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56889) NimBLE: att_handle=19[0m
+
+[0;32mI (56911) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=141[0m
+[0;32mI (56985) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56985) NimBLE: att_handle=19[0m
+
+[0;32mI (57009) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=150[0m
+[0;32mI (57057) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=156[0m
+[0;32mI (57082) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57082) NimBLE: att_handle=19[0m
+
+[0;32mI (57106) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=165[0m
+[0;32mI (57155) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=168[0m
+[0;32mI (57178) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57178) NimBLE: att_handle=19[0m
+
+[0;32mI (57186) beat: low=2206 mean=5400 thr=9048[0m
+[0;32mI (57252) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=172[0m
+[0;32mI (57274) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57274) NimBLE: att_handle=19[0m
+
+[0;32mI (57301) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=175[0m
+[0;32mI (57350) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=175[0m
+[0;32mI (57370) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57370) NimBLE: att_handle=19[0m
+
+[0;32mI (57394) beat: BEAT low=12444 thr=9051[0m
+[0;32mI (57465) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57465) NimBLE: att_handle=19[0m
+
+[0;32mI (57554) beat: BEAT low=10106 thr=9338[0m
+[0;32mI (57562) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57562) NimBLE: att_handle=19[0m
+
+[0;32mI (57642) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=175[0m
+[0;32mI (57658) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57658) NimBLE: att_handle=19[0m
+
+[0;32mI (57740) ble: App ghi: power=1 mode=0 hue=138 sat=222 bright=123 sens=175[0m
+[0;32mI (57754) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57754) NimBLE: att_handle=19[0m
+
+[0;32mI (57849) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57849) NimBLE: att_handle=19[0m
+
+[0;32mI (57945) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57945) NimBLE: att_handle=19[0m
+
+[0;32mI (57954) beat: BEAT low=13897 thr=9851[0m
+[0;32mI (58041) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58041) NimBLE: att_handle=19[0m
+
+[0;32mI (58137) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58137) NimBLE: att_handle=19[0m
+
+[0;32mI (58210) beat: low=7228 mean=7478 thr=14418[0m
+[0;32mI (58234) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58234) NimBLE: att_handle=19[0m
+
+[0;32mI (58265) dsp: FFT 22220 us, peak x1000=233, agc x1000=332[0m
+[0;32mI (58329) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58329) NimBLE: att_handle=19[0m
+
+[0;32mI (58425) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58426) NimBLE: att_handle=19[0m
+
+[0;32mI (58521) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58521) NimBLE: att_handle=19[0m
+
+[0;32mI (58617) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58617) NimBLE: att_handle=19[0m
+
+[0;32mI (58713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58713) NimBLE: att_handle=19[0m
+
+[0;32mI (58809) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58809) NimBLE: att_handle=19[0m
+
+[0;32mI (58905) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58905) NimBLE: att_handle=19[0m
+
+[0;32mI (59001) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59001) NimBLE: att_handle=19[0m
+
+[0;32mI (59026) beat: BEAT low=15717 thr=13973[0m
+[0;32mI (59097) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59097) NimBLE: att_handle=19[0m
+
+[0;32mI (59193) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59193) NimBLE: att_handle=19[0m
+
+[0;32mI (59234) beat: low=7052 mean=6953 thr=11445[0m
+[0;32mI (59289) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59289) NimBLE: att_handle=19[0m
+
+[0;32mI (59385) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59385) NimBLE: att_handle=19[0m
+
+[0;32mI (59474) beat: BEAT low=10512 thr=9975[0m
+[0;32mI (59482) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59482) NimBLE: att_handle=19[0m
+
+[0;32mI (59577) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59577) NimBLE: att_handle=19[0m
+
+[0;32mI (59673) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59673) NimBLE: att_handle=19[0m
+
+[0;32mI (59769) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59769) NimBLE: att_handle=19[0m
+
+[0;32mI (59865) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59865) NimBLE: att_handle=19[0m
+
+[0;32mI (59961) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59961) NimBLE: att_handle=19[0m
+
+[0;32mI (60057) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60057) NimBLE: att_handle=19[0m
+
+[0;32mI (60083) beat: BEAT low=16589 thr=8465[0m
+[0;32mI (60153) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60153) NimBLE: att_handle=19[0m
+
+[0;32mI (60249) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60249) NimBLE: att_handle=19[0m
+
+[0;32mI (60258) beat: low=9749 mean=5988 thr=10471[0m
+[0;32mI (60275) beat: BEAT low=22004 thr=10563[0m
+[0;32mI (60313) dsp: FFT 22135 us, peak x1000=377, agc x1000=377[0m
+[0;32mI (60345) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60345) NimBLE: att_handle=19[0m
+
+[0;32mI (60418) beat: BEAT low=17232 thr=12375[0m
+[0;32mI (60442) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60442) NimBLE: att_handle=19[0m
+
+[0;32mI (60537) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60537) NimBLE: att_handle=19[0m
+
+[0;32mI (60562) beat: BEAT low=15662 thr=13032[0m
+[0;32mI (60633) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60633) NimBLE: att_handle=19[0m
+
+[0;32mI (60729) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60729) NimBLE: att_handle=19[0m
+
+[0;32mI (60825) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60825) NimBLE: att_handle=19[0m
+
+[0;32mI (60921) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60921) NimBLE: att_handle=19[0m
+
+
+Task            Abs time   %CPU
+monitor        	81490		<1%
+IDLE           	10535724		17%
+Audio_Sample   	12225239		20%
+BLE_Notify     	516841		<1%
+Tmr Svc        	77673		<1%
+nimble_host    	381633		<1%
+btController   	310668		<1%
+DSP_FFT        	35778022		58%
+LED_Effect     	641250		1%
+Button         	44		<1%
+esp_timer      	49720		<1%
+
+[0;32mI (60990) main: FFT 22194 us (cua so 32000 us), heap free 179284[0m
+[0;32mI (61017) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61017) NimBLE: att_handle=19[0m
+
+[0;32mI (61019) main: BLE: da ket noi[0m
+[0;32mI (61059) beat: BEAT low=31717 thr=13956[0m
+[0;32mI (61113) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61113) NimBLE: att_handle=19[0m
+
+[0;32mI (61209) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61209) NimBLE: att_handle=19[0m
+
+[0;32mI (61282) beat: low=3327 mean=8076 thr=16520[0m
+[0;32mI (61306) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61306) NimBLE: att_handle=19[0m
+
+[0;32mI (61401) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61401) NimBLE: att_handle=19[0m
+
+[0;32mI (61497) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61497) NimBLE: att_handle=19[0m
+
+[0;32mI (61593) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61593) NimBLE: att_handle=19[0m
+
+[0;32mI (61689) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61689) NimBLE: att_handle=19[0m
+
+[0;32mI (61785) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61785) NimBLE: att_handle=19[0m
+
+[0;32mI (61881) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61881) NimBLE: att_handle=19[0m
+
+[0;32mI (61977) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61977) NimBLE: att_handle=19[0m
+
+[0;32mI (62073) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62073) NimBLE: att_handle=19[0m
+

@@ -1,0 +1,79 @@
+Command: C:\Espressif\tools\python\v6.1-beta1\venv\Scripts\python.exe C:\esp\v6.1-beta1\esp-idf\tools/idf_monitor.py -p COM7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace D:\DUT\Year5\HeThongNhung\ambilight\build\ambilight.elf D:\DUT\Year5\HeThongNhung\ambilight\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1-beta1\venv\Scripts\python.exe' 'C:\esp\v6.1-beta1\esp-idf\tools\idf.py'
+ESP-ROM:esp32c3-api1-20210207
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x155c
+load:0x403cbf10,len:0xd10
+load:0x403ce710,len:0x2fcc
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v6.1-beta1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Nov 27 2026 10:09:55[0m
+[0;32mI (30) boot: chip revision: v0.4[0m
+[0;32mI (31) boot: efuse block revision: v1.3[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3c060020 size=151cch ( 86476) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=000251f4 vaddr=3fc92a00 size=02780h ( 10112) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=0002797c vaddr=40380000 size=0869ch ( 34460) load[0m
+[0;32mI (114) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=5cdfch (380412) map[0m
+[0;32mI (176) esp_image: segment 4: paddr=0008ce24 vaddr=4038869c size=0a2e0h ( 41696) load[0m
+[0;32mI (184) esp_image: segment 5: paddr=0009710c vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (191) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (191) boot: Disabling RNG early entropy source...[0m
+[0;32mI (202) cpu_start: Unicore app[0m
+[0;32mI (210) cpu_start: GPIO 20 and 21 are used as console UART I/O pins[0m
+[0;32mI (210) cpu_start: Pro cpu start user code[0m
+[0;32mI (210) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (212) app_init: Application information:[0m
+[0;32mI (216) app_init: Project name:     ambilight[0m
+[0;32mI (220) app_init: App version:      1[0m
+[0;32mI (224) app_init: Compile time:     Nov 27 2026 10:09:43[0m
+[0;32mI (229) app_init: ELF file SHA256:  573ae8ab7...[0m
+[0;32mI (233) app_init: ESP-IDF:          v6.1-beta1[0m
+[0;32mI (237) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (241) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (245) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (249) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (255) heap_init: At 3FC99CD0 len 00026330 (152 KiB): RAM[0m
+[0;32mI (260) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (266) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (272) heap_init: At 50000024 len 00001FC4 (7 KiB): RTCRAM[0m
+[0;32mI (278) spi_flash: detected chip: generic[0m
+[0;32mI (281) spi_flash: flash io: dio[0m
+[0;33mW (284) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (297) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (303) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (309) coexist: coex firmware version: 789e098[0m
+[0;32mI (314) coexist: coexist rom version 9387209[0m
+[0;32mI (318) main_task: Started on CPU0[0m
+[0;32mI (327) main_task: Calling app_main()[0m
+[0;32mI (359) button: Button task start: OK[0m
+[0;32mI (360) ble: Khoi dong NimBLE host...[0m
+[0;32mI (360) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (360) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (365) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (373) BLE_INIT: Bluetooth MAC: e8:06:90:66:1d:26[0m
+[0;32mI (378) phy_init: phy_version 1235,8bd8c6fc,Apr 13 2026,18:46:20[0m
+[0;32mI (416) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (417) ble: === BLE SAN SANG === dia chi E8:06:90:66:1D:26[0m
+[0;32mI (418) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (421) NimBLE: disc_mode=2[0m
+[0;32mI (423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (432) NimBLE: [0m
+
+[0;32mI (434) ble: Dang quang ba, ten "AmbiLED" - SAN SANG KET NOI[0m
+[0;32mI (439) main: Da tao xong cac task: audio, dsp, led, button, ble. Cho BLE san sang...[0m
+[0;32mI (447) main_task: Returned from app_main()[0m
+[0;32mI (863) audio: I2S dang thu mau: fs=16000 Hz, khoi 256 mau (16 ms), khung FFT 512 mau[0m
